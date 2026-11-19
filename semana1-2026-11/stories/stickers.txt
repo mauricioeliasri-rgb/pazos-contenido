@@ -1,0 +1,7 @@
+jue19_1930: encuesta: Libreta / Excel / Sistema
+vie20_1300: caja de preguntas
+sab21_1300: quiz: Sí / No
+dom22_1200: sin sticker
+lun23_1900: encuesta: Sí, seguido / A veces / Nunca
+mar24_1300: sin sticker
+mie25_1300: caja de preguntas
