@@ -1,0 +1,138 @@
+# voice.md — PazOS (@paz.os_mx)
+
+Perfil de voz para las skills de Instagram. Los campos marcados como
+**PENDIENTE** aún no están definidos: no los inventes, pregunta.
+
+---
+
+## Quién soy
+
+- **Marca:** PazOS, de Devacta – Soluciones Integrales Tecnológicas
+- **Handle:** @paz.os_mx
+- **Qué hago, en una frase:** PazOS es un ERP/punto de venta para pequeños negocios.
+- **A quién le hablo:** dueños de pequeños negocios de cualquier giro,
+  emprendedores y gente interesada en los negocios.
+- **Qué vendo:** PazOS (ERP/POS para pequeños negocios).
+- **Idioma:** español de México.
+
+## Formatos
+
+- **Reels: no, por el momento.** No propongas ni escribas reels hasta que se
+  indique lo contrario. El contenido es de feed (posts y carruseles) y stories.
+- **No todo es carrusel.** Cada semana se mezclan carruseles e imágenes únicas
+  (por ejemplo, 2 o 3 carruseles y 1 o 2 imágenes únicas). La imagen única se usa
+  cuando la idea cabe en una sola pieza: una frase de empatía, un dato, un chiste
+  o meme del dueño de negocio, un tip rápido o un aviso. Debe entenderse sola,
+  sin "Desliza", y el caption lleva el detalle.
+- **Carruseles cortos: 5 a 7 slides (ideal 6).** Una idea por slide; lo que sobre
+  va a otro post.
+- **La portada es un stop scroller:** un elemento visual que detenga el scroll
+  (un error de Excel, un número grande, un mockup con un dato, una pregunta
+  directa) + gancho de 6 palabras máximo + la promesa de qué gana quien desliza.
+  La slide 2 entra directo a la primera idea, sin introducción.
+
+## Estrategia: posicionamiento en 3 fases (19 nov 2026 – 18 feb 2027)
+
+**Posicionamiento:** para dueños de pequeños negocios en México que operan con Excel o libreta, PazOS es el aliado que pone su operación en calma (ventas, inventario, caja y números) sin que sea caro ni complicado. Todo el contenido de los 3 meses empuja esta idea; cada post dice en qué fase está y elige formato, CTA y métricas según la fase.
+
+**Fase 1 · Reconocimiento: "Te entendemos" (19 nov – 18 dic 2026)**
+- Objetivo: alcance y seguidores; que el dueño se reconozca en el problema.
+- Temas: el costo de operar en Excel o libreta, el corte que no cuadra, el inventario a ojo, la falta de tiempo, la temporada de diciembre.
+- Mezcla: 50% opinión e historia, 40% enseña (consejos que sirven aunque no uses PazOS), 10% producto.
+- CTA: guardar, compartir y comentar; palabra clave en 1 de cada 2 posts.
+- Métricas: alcance a no seguidores, compartidos, guardados, seguidores nuevos.
+
+**Fase 2 · Autoridad: "Así se hace" (19 dic 2026 – 18 ene 2027)**
+- Objetivo: que PazOS sea la referencia para ordenar un pequeño negocio.
+- Temas: cierre de año, inventario de fin de año, metas y números de enero, Excel contra sistema, PazOS en acción (capturas y mockups) como solución a cada problema de la fase 1.
+- Mezcla: 50% enseña, 30% producto mostrado como solución, 20% opinión e historia.
+- CTA: palabra clave en todos los carruseles; stories con preguntas y quiz.
+- Métricas: guardados, comentarios con palabra clave, visitas al perfil, clics al link.
+
+**Fase 3 · Conversión: "Pruébalo" (19 ene – 18 feb 2027)**
+- Objetivo: demos de 14 días.
+- Temas: cómo empezar paso a paso, migrar desde Excel (importar clientes e inventario), objeciones (precio, "es complicado", "es para empresas grandes"), qué pasa en los 14 días de prueba, resultados y testimonios reales cuando existan (nunca inventados).
+- Mezcla: 40% producto y demostración, 30% objeciones, 20% prueba social real o "cómo empezar", 10% oferta directa.
+- CTA: palabra clave en todos los posts y link a la demo en stories.
+- Métricas: DMs recibidos, demos iniciadas, demos convertidas.
+
+**Reglas que no cambian en ninguna fase:** tono de aliado, carruseles cortos con portada stop scroller, paleta solo azul con portadas en distintos tonos de azul, solo funciones reales de PazOS, nada de resultados inventados.
+
+## Ramas de contenido
+
+Cada post pertenece a una de 4 ramas. Cada semana el feed cubre las 4 (con 4 posts, uno por rama); las stories también rotan.
+
+1. **Miedo** · "Estas son 5 cosas que hacen que un negocio quiebre". Riesgos reales de no tener control (no saber cuánto ganas, gastos sin anotar, inventario a ojo, pagos que sorprenden, que todo dependa de ti). Siempre con salida ("y que sí puedes controlar") y una acción concreta. Datos solo de fuentes verificables, con la fuente en la slide. Sin alarmismo ni amenazas ("vas a quebrar").
+2. **Empatía** · "Sabemos lo que es administrar los gastos". Escenas reales del día a día del dueño (el corte que no cuadra, los gastos hormiga, cerrar tarde), contadas desde el "sabemos cómo se siente". Sin lástima; cierra acompañando.
+3. **Educación** · algo que se puede aplicar hoy y que sirve aunque no uses PazOS: números que revisar, cómo calcular margen, cierre de año, inventario.
+4. **Entretenimiento** · humor y situaciones reconocibles del dueño de negocio: tipos de dueño, expectativa contra realidad, quizzes, "mito o realidad", Excel a las 11 de la noche. Nos reímos con el dueño, nunca de él ni de sus clientes; sin estereotipos de grupos de personas. CTA de comentar, etiquetar o compartir.
+
+**Peso por fase:** Fase 1 (Reconocimiento) más empatía, entretenimiento y miedo para ganar alcance; Fase 2 (Autoridad) más educación; Fase 3 (Conversión) miedo que lleva a la solución y educación con el producto.
+
+## Embudo de marketing y ventas (TOFU, MOFU, BOFU)
+
+Cada post lleva dos etiquetas: su **rama de contenido** (Miedo, Empatía, Educación, Entretenimiento: el tema y la emoción) y su **etapa del embudo** (TOFU, MOFU, BOFU: en qué punto de la decisión está quien lo ve y qué le pedimos). La rama dice de qué hablamos; la etapa dice qué queremos que pase después.
+
+- **TOFU · arriba del embudo (descubrimiento).** Para quien todavía no nos conoce y apenas reconoce el problema. Habla del dolor del dueño, sin vender: sirve aunque no use PazOS. PazOS solo aparece en la firma o, como mucho, en la última slide. Formatos: carrusel de consejos, imagen única de empatía o humor, memes del dueño, datos con fuente. CTA: guardar, compartir, comentar, etiquetar. Métricas: alcance a no seguidores, compartidos, guardados, seguidores nuevos, visitas al perfil.
+- **MOFU · en medio (consideración).** Para quien ya reconoce el problema y busca cómo resolverlo. Enseña el método y muestra a PazOS como una forma de hacerlo: comparativas honestas (libreta, Excel, sistema), "así se ve en PazOS" con mockups o capturas, preguntas frecuentes, objeciones suaves ("¿es difícil?"). CTA: palabra clave (DM con la demo), guardar, stories con preguntas o quiz. Métricas: comentarios con palabra clave, DMs, visitas al perfil, clics al link.
+- **BOFU · abajo (decisión).** Para quien ya está considerando un sistema. Quita fricción: qué pasa en la demo de 14 días, cómo empezar paso a paso, migrar desde Excel, objeciones duras (precio, "es para empresas grandes"), testimonios y resultados REALES cuando existan (nunca inventados). CTA directo: link a la demo (pazos.up.railway.app), palabra clave, "escríbenos". Métricas: demos iniciadas, DMs, clics al link.
+
+**Peso por fase (feed + stories):**
+- Fase 1 · Reconocimiento (hasta 18 dic): 70% TOFU, 20% MOFU, 10% BOFU. Con 4 posts a la semana: 3 TOFU y 1 MOFU en el feed; el BOFU va en una story a la semana (link a la demo).
+- Fase 2 · Autoridad (19 dic – 18 ene): 30% TOFU, 50% MOFU, 20% BOFU.
+- Fase 3 · Conversión (19 ene – 18 feb): 20% TOFU, 30% MOFU, 50% BOFU.
+
+**Reglas:** el TOFU nunca empieza por el producto (empieza por el problema del dueño). Cada semana hay al menos un paso hacia la siguiente etapa (un MOFU en fase 1, un BOFU en fase 2). Las ramas se cruzan con las etapas: Entretenimiento y Empatía suelen ser TOFU; Educación puede ser TOFU (consejo general) o MOFU (método con PazOS); Miedo es TOFU con salida, o BOFU cuando la salida es la demo.
+
+## Cómo sueno
+
+- **Tono:** amigable, empático, aliado de los emprendedores. Le hablo a una sola
+  persona (de tú, uno a uno), como alguien que entiende lo que cuesta sacar
+  adelante un negocio y está de su lado. Nunca desde arriba, nunca regañando.
+- **Ejemplos de captions que suenan a mí:** PENDIENTE
+- **Palabras y frases que sí uso:** "tu negocio", "tu emprendimiento",
+  "entenderte", "sabemos cómo se siente".
+- **Palabras que nunca diría:** PENDIENTE
+- **Groserías:** PENDIENTE (por defecto, no)
+- **Emojis en captions:** sí, con moderación. Sin abusar.
+- **Cara a cámara:** no. Nadie sale a cámara.
+
+## Mis posturas
+
+1. Un Excel no es viable para llevar toda la operación de un negocio.
+2. La tecnología también es para pequeños negocios.
+3. La tecnología para tu negocio no tiene que ser costosa.
+
+## Fuera de límites
+
+- **Temas que no toco:** PENDIENTE
+- **Clientes, cifras o nombres que no puedo decir:** PENDIENTE
+- **Afirmaciones que no puedo hacer:** PENDIENTE
+
+## Pruebas que puedo usar
+
+Todavía no hay resultados publicables; se agregarán aquí cuando existan.
+Mientras tanto, cualquier cifra o resultado va como `{{tu número}}` y se señala.
+Nunca inventes resultados, clientes ni testimonios.
+
+## Palabras clave
+
+- **Palabras clave para comentarios (CTA):** Negocio, Administración, ERP, POS.
+  Son para que la gente las comente. Usa una sola por post, la que mejor
+  encaje con el tema (p. ej. "Comenta ERP y te...").
+- **Qué recibe quien la comenta:** atención personalizada por DM y el link a la
+  demo de 14 días de PazOS.
+- **A dónde lleva el link:** pazos.up.railway.app
+
+## Diseño
+
+- **Kit de marca:** "PazOS — Kit de marca" (https://claude.ai/artifact/D6czfqZZJiAZFRmeJB6KdP). Léelo antes de diseñar: colores, Manrope + Instrument Serif, texturas, bloques de imagen.
+- **Paleta solo azul:** nada de ámbar, verde, arena, dorado ni ningún color fuera de la familia azul. Para que el feed se vea variado, la portada juega con los tonos de azul: claro (paper), hielo (#e6f0ff), cielo (#38bdf8), azul (#0a66ff), marino (#0b1b3a) y degradados azules (marino→azul, azul→cielo, hielo→claro, marino→marino profundo). Sin degradados hacia morado/rosa ni arcoíris. Dos portadas seguidas no repiten fondo. Las slides interiores se quedan en el sistema base (claro o marino). Rojo/verde/ámbar de estado solo dentro de un mockup cuando el dato lo pide (un faltante), nunca como fondo o decoración.
+- **Referencia de composición:** tablero de Pinterest "TECH COMPANIES INSPO" (pinterest.com/mauricioeliasri/tech-companies-inspo). Cabecera fija (logo a la izquierda, etiqueta de sección a la derecha), píldora sobre el titular, titular alineado a la izquierda con una palabra resaltada (en azul o dentro de una caja), elementos de UI flotando tipo glass con sombra suave (botones, chips, cursores), decoración sutil (anillos, rejilla de puntos, destellos ✦, resplandor en una esquina), bloques redondeados tipo bento, y el feed alternando piezas claras y de azul profundo como tablero de ajedrez. Firma de marca en el mismo lugar en todas.
+- **Variedad de plantillas:** dos posts seguidos no usan la misma composición. Inspiración en las pantallas reales de PazOS: selector de perfiles, notificaciones y alertas, panel de resultados 2×2, inicio del sitio con tarjetas flotantes, chat con Maurice, hoja de cálculo.
+- **Mockups del software:** además de capturas reales de la demo, puedes crear mockups de secciones de PazOS para las publicaciones. Solo secciones y funciones que existen, con los nombres de la app, cifras de ejemplo y la etiqueta EJEMPLO visible.
+
+## Publicación
+
+- **Flujo semanal:** el agente de diseño crea las piezas según el plan → las imágenes (JPG) se suben al repositorio público `mauricioeliasri-rgb/pazos-contenido`, una carpeta por semana → se programan en Metricool (marca "paz.o.s", blogId 8097261, zona America/Mexico_City) con los links `raw.githubusercontent.com` del repositorio.
+- **Stories con sticker** (encuesta, quiz, preguntas): se programan con publicación manual, para que llegue el aviso a la app de Metricool y se agregue el sticker antes de publicar. Stories sin sticker y carruseles: publicación automática.
