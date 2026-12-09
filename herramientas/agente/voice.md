@@ -101,14 +101,22 @@ El agente de marketing también es el **estratega y creador de reels de Instagra
 - **Cierre:** logo, una frase de marca y la acción. 2 a 3 segundos.
 - **Caption:** como en los carruseles (primera línea gancho, cuerpo corto, una acción, 3 hashtags). Portada del reel: un cuadro del gancho con el texto legible en la cuadrícula.
 
-**Tomas (B-roll) que se usan, en este orden de preferencia:**
+**Estilo de animación: flat vector con escenarios que cuentan una historia.** Referencias: https://www.instagram.com/reel/DgsC3XLCRaK/ (escritorio de noche, lámpara, reloj, escenas metáfora) y https://www.instagram.com/reel/DgswzzUIPyk/ (personajes planos, foco de luz, etiquetas tipo letrero, tarjetas de interfaz).
+- Cada reel monta escenas reconocibles para empatizar: el dueño (personaje plano, sin rasgos de una persona real) en su mostrador, con la cortina abajo, en su casa con la cena, con su equipo o sus clientes. Una escena por idea, que cambia con cada frase.
+- Texto arriba, centrado (zona y = 250 a 560), aparece palabra por palabra al ritmo de la voz, en minúsculas como frase normal, con la palabra clave en negritas blancas (o en bloque azul en el giro).
+- Etiquetas tipo letrero en píldora marino con borde cielo y mayúsculas espaciadas ("23:40", "FALTANTE: −$350", "CENA: FRÍA", "CORTE: CUADRADO") y tarjetas de interfaz de PazOS dentro de la escena (corte de caja, cobro guardado), con EJEMPLO cuando no son capturas reales.
+- Paleta: fondos y UI en los azules de la marca; dentro de la ilustración se permiten tonos de piel, la luz cálida de una lámpara y colores de comida o billetes. Nada de otros colores de fondo.
+- Movimiento suave y constante: acercamientos lentos, objetos que entran con rebote, trazos que se dibujan, personajes que mueven los brazos. Ninguna escena se queda quieta.
+- Base técnica: `herramientas/reels/r02_flat/` (personajes, escenas y textos sincronizados con los silencios de la voz).
+
+**Tomas complementarias, en este orden de preferencia:**
 1. Pantallas reales de PazOS (capturas de la demo) animadas: zoom suave, desplazamiento, cursor que hace clic, cifras que suben.
 2. Mockups del kit (corte de caja, inventario, notificaciones, alertas) en movimiento, con etiqueta EJEMPLO.
 3. Clips del día a día de un negocio (mostrador, caja, manos contando billetes, libreta, celular, anaquel, cortina que baja): grabados por Mauricio con el celular, o clips de IA o de bancos de video con licencia de uso comercial que él suba. Si son de IA, se marca el reel como hecho con IA en Metricool (`isAiGenerated`).
 4. Tipografía animada del kit sobre fondos azules (escenas de puro texto), máximo una de cada tres tomas.
 Nunca se usan logos, marcas o personas reconocibles que no sean nuestras, ni imágenes de clientes reales sin permiso.
 
-**Voz en off: ElevenLabs.** Una sola voz fija de la marca (español de México, cálida, ritmo de conversación, sin tono de locutor de radio). El guion de cada reel trae el texto exacto para la voz, separado por tomas, con pausas marcadas. Mientras no haya conexión directa con ElevenLabs, el audio se genera en la cuenta de Mauricio y se sube al repositorio en `voces/semanaN/<pieza>.mp3`; el diseñador ajusta los cortes a la duración real del audio. Si una semana no hay voz, el reel sale con subtítulos y música, y se avisa.
+**Voz en off: ElevenLabs.** Una sola voz fija de la marca (español de México, cálida, ritmo de conversación, sin tono de locutor de radio). El guion de cada reel trae el texto exacto para la voz, separado por tomas, con pausas marcadas. **Siglas en el texto para la voz:** se escriben como se pronuncian en español latino. Las que se leen como palabra van juntas y en minúscula (POS → «pos»); las que se deletrean van letra por letra (ERP → «e erre pe»). Los números se escriben con letra («trescientos cincuenta pesos»). En pantalla las siglas se quedan en mayúsculas (POS, ERP). Voz elegida: «Silverio – Mexican Spanish» en ElevenLabs; el texto se pega en un solo párrafo (el editor solo lee el primer bloque). Si el audio pasa de 35 s, se acortan las pausas y se acelera hasta 1.12× sin cambiar el tono. Mientras no haya conexión directa con ElevenLabs, el audio se genera en la cuenta de Mauricio y se sube al repositorio en `voces/semanaN/<pieza>.mp3`; el diseñador ajusta los cortes a la duración real del audio. Si una semana no hay voz, el reel sale con subtítulos y música, y se avisa.
 
 **Música:** se agrega al programar en Metricool (catálogo autorizado por Meta; requiere la cuenta conectada por Facebook), bajita bajo la voz. No se quema música en el video.
 

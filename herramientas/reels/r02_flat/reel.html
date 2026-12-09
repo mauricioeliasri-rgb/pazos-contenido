@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Reel 02 · flat vector</title>
+<style>
+@font-face{font-family:Manrope;font-weight:500;src:url(fonts/manrope-latin-500-normal.woff2)}
+@font-face{font-family:Manrope;font-weight:700;src:url(fonts/manrope-latin-700-normal.woff2)}
+@font-face{font-family:Manrope;font-weight:800;src:url(fonts/manrope-latin-800-normal.woff2)}
+@font-face{font-family:"Instrument Serif";font-style:italic;src:url(fonts/instrument-serif-latin-400-italic.woff2)}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#071331}
+body{font-family:Manrope,sans-serif;-webkit-font-smoothing:antialiased}
+.sc{position:absolute;inset:0;display:none;overflow:hidden}
+.sc svg.bg{position:absolute;inset:0}
+#cap{position:absolute;left:90px;right:90px;top:250px;text-align:center;font-weight:700;font-size:74px;line-height:1.14;letter-spacing:-2px;z-index:40}
+#cap span{display:inline-block;margin:0 .12em;transition:none}
+#cap.dark{color:#9fb0cc} #cap.dark b{color:#fff;font-weight:800}
+#cap.light{color:#56657d} #cap.light b{color:#0b1b3a;font-weight:800}
+#cap b.hl{background:#0a66ff;color:#fff;border-radius:14px;padding:0 .14em}
+.pill{position:absolute;font-family:Manrope;font-weight:800;font-size:34px;letter-spacing:3px;text-transform:uppercase;color:#e7eefb;background:#0b1b3a;border:3px solid #38bdf8;border-radius:16px;padding:12px 24px;white-space:nowrap;z-index:30}
+.pill.red{border-color:#f87171;color:#fecaca}
+.pill.ok{border-color:#38bdf8;color:#fff;background:#0a66ff}
+</style></head><body>
+
+<!-- A · fachada de noche -->
+<section class="sc" id="A"><svg class="bg" viewBox="0 0 1080 1920">
+ <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050d24"/><stop offset="1" stop-color="#122b5e"/></linearGradient>
+ <radialGradient id="glowA" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#ffd27a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+ <radialGradient id="lampA" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe3a3" stop-opacity=".55"/><stop offset="1" stop-color="#ffe3a3" stop-opacity="0"/></radialGradient></defs>
+ <rect width="1080" height="1920" fill="url(#sky)"/>
+ <g fill="#e7eefb" id="stars"><circle cx="120" cy="620" r="3"/><circle cx="300" cy="560" r="2"/><circle cx="860" cy="600" r="3"/><circle cx="960" cy="700" r="2"/><circle cx="700" cy="540" r="2"/></g>
+ <circle cx="880" cy="640" r="46" fill="#e7eefb"/><circle cx="900" cy="628" r="42" fill="#0a1a40"/>
+ <!-- edificio -->
+ <rect x="150" y="760" width="780" height="760" fill="#16305f"/>
+ <rect x="150" y="760" width="780" height="30" fill="#0b1b3a"/>
+ <rect x="230" y="820" width="620" height="110" rx="18" fill="#0a66ff"/>
+ <text x="540" y="895" text-anchor="middle" font-family="Manrope" font-weight="800" font-size="62" fill="#fff" letter-spacing="6">TU NEGOCIO</text>
+ <!-- cortina -->
+ <g id="shutterA"><rect x="230" y="980" width="620" height="520" fill="#8ea3c7"/>
+  <g stroke="#6f86ad" stroke-width="6">
+   <line x1="230" y1="1020" x2="850" y2="1020"/><line x1="230" y1="1060" x2="850" y2="1060"/><line x1="230" y1="1100" x2="850" y2="1100"/><line x1="230" y1="1140" x2="850" y2="1140"/><line x1="230" y1="1180" x2="850" y2="1180"/><line x1="230" y1="1220" x2="850" y2="1220"/><line x1="230" y1="1260" x2="850" y2="1260"/><line x1="230" y1="1300" x2="850" y2="1300"/><line x1="230" y1="1340" x2="850" y2="1340"/><line x1="230" y1="1380" x2="850" y2="1380"/><line x1="230" y1="1420" x2="850" y2="1420"/><line x1="230" y1="1460" x2="850" y2="1460"/></g></g>
+ <rect x="230" y="1488" width="620" height="12" fill="#ffd27a" id="slit"/>
+ <path d="M230 1500 L850 1500 L1000 1700 L80 1700 Z" fill="url(#glowA)" opacity=".55" id="spill"/>
+ <!-- piso -->
+ <rect x="0" y="1500" width="1080" height="420" fill="#0b1b3a"/>
+ <!-- poste -->
+ <rect x="960" y="900" width="14" height="600" fill="#0b1b3a"/><rect x="930" y="880" width="74" height="22" rx="8" fill="#0b1b3a"/>
+ <circle cx="967" cy="920" r="140" fill="url(#lampA)"/>
+</svg>
+<div class="pill" id="pA" style="left:380px;top:640px">23:40</div>
+</section>
+
+<!-- B · mostrador contando -->
+<section class="sc" id="B"><svg class="bg" viewBox="0 0 1080 1920">
+ <defs><radialGradient id="lampB" cx=".5" cy=".2" r=".7"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient></defs>
+ <rect width="1080" height="1920" fill="#0b1b3a"/>
+ <rect x="0" y="560" width="1080" height="960" fill="#10275a"/>
+ <!-- anaqueles -->
+ <g fill="#16305f"><rect x="60" y="640" width="300" height="20"/><rect x="60" y="800" width="300" height="20"/><rect x="720" y="640" width="300" height="20"/><rect x="720" y="800" width="300" height="20"/></g>
+ <g><rect x="80" y="580" width="50" height="60" rx="8" fill="#38bdf8"/><rect x="145" y="595" width="40" height="45" rx="8" fill="#0a66ff"/><rect x="200" y="575" width="55" height="65" rx="8" fill="#e7eefb"/><rect x="270" y="590" width="45" height="50" rx="8" fill="#38bdf8"/>
+  <rect x="740" y="585" width="55" height="55" rx="8" fill="#e7eefb"/><rect x="810" y="575" width="45" height="65" rx="8" fill="#0a66ff"/><rect x="870" y="595" width="60" height="45" rx="8" fill="#38bdf8"/>
+  <rect x="90" y="740" width="60" height="60" rx="8" fill="#0a66ff"/><rect x="170" y="750" width="50" height="50" rx="8" fill="#e7eefb"/><rect x="760" y="745" width="50" height="55" rx="8" fill="#38bdf8"/><rect x="830" y="735" width="60" height="65" rx="8" fill="#e7eefb"/></g>
+ <!-- lámpara colgante -->
+ <line x1="540" y1="560" x2="540" y2="700" stroke="#050d24" stroke-width="6"/>
+ <path d="M480 700 h120 l-25 -40 h-70 Z" fill="#050d24"/>
+ <path d="M490 705 L320 1480 L760 1480 L590 705 Z" fill="url(#lampB)"/>
+ <!-- persona -->
+ <g id="perB" transform="translate(540 1060)"></g>
+ <!-- mostrador -->
+ <rect x="120" y="1240" width="840" height="260" rx="20" fill="#16305f"/><rect x="100" y="1220" width="880" height="40" rx="12" fill="#1e3f7a"/>
+ <!-- caja registradora -->
+ <rect x="640" y="1120" width="220" height="110" rx="16" fill="#0a66ff"/><rect x="665" y="1140" width="120" height="40" rx="8" fill="#e7eefb"/>
+ <!-- billetes -->
+ <g id="billsB"></g>
+ <rect x="0" y="1500" width="1080" height="420" fill="#071331"/>
+</svg>
+<div class="pill" id="pB" style="left:360px;top:600px">CONTEO 1</div>
+</section>
+
+<!-- C · libreta -->
+<section class="sc" id="C"><svg class="bg" viewBox="0 0 1080 1920">
+ <rect width="1080" height="1920" fill="#10275a"/>
+ <g id="nbC" transform="rotate(-5 540 1000)">
+  <rect x="190" y="560" width="700" height="880" rx="24" fill="#fbf8ef"/>
+  <g stroke="#bcd3f0" stroke-width="3"><line x1="190" y1="700" x2="890" y2="700"/><line x1="190" y1="790" x2="890" y2="790"/><line x1="190" y1="880" x2="890" y2="880"/><line x1="190" y1="970" x2="890" y2="970"/><line x1="190" y1="1060" x2="890" y2="1060"/><line x1="190" y1="1150" x2="890" y2="1150"/><line x1="190" y1="1240" x2="890" y2="1240"/><line x1="190" y1="1330" x2="890" y2="1330"/></g>
+  <line x1="280" y1="560" x2="280" y2="1440" stroke="#f4a3a3" stroke-width="4"/>
+  <g fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round">
+   <path d="M320 680 q40 -30 80 0 t80 0 t80 0 t80 0"/><path d="M320 770 q35 -25 70 0 t70 0 t70 0"/><path d="M320 860 q40 -30 80 0 t80 0 t80 0 t80 0 t60 0"/>
+   <path d="M320 950 q35 -25 70 0 t70 0"/><path d="M320 1040 q40 -30 80 0 t80 0 t80 0"/><path d="M320 1130 q35 -25 70 0 t70 0 t70 0 t70 0"/></g>
+  <g fill="none" stroke="#0a66ff" stroke-width="9" stroke-linecap="round" id="tachC">
+   <path d="M305 675 L660 690"/><path d="M305 690 L660 668"/><path d="M305 945 L470 955"/><path d="M560 760 l90 -30 l-25 40"/><path d="M470 1040 q80 -90 160 0 q-60 50 -120 10"/><path d="M300 1125 L740 1140"/>
+  </g>
+  <text x="560" y="1290" text-anchor="middle" font-family="Instrument Serif" font-style="italic" font-size="78" fill="#334155" id="luegoC">luego lo anoto</text>
+ </g>
+ <!-- lápiz -->
+ <g id="penC"><rect x="0" y="-12" width="260" height="24" rx="12" fill="#38bdf8"/><path d="M260 -12 l40 12 l-40 12 Z" fill="#fbd38d"/><path d="M290 -3 l10 3 l-10 3Z" fill="#0b1b3a"/></g>
+</svg></section>
+
+<!-- D · cena que se enfría -->
+<section class="sc" id="D"><svg class="bg" viewBox="0 0 1080 1920">
+ <rect width="1080" height="1920" fill="#0b1b3a"/>
+ <rect x="0" y="560" width="1080" height="940" fill="#122b5e"/>
+ <!-- ventana -->
+ <rect x="640" y="640" width="280" height="300" rx="16" fill="#050d24"/><line x1="780" y1="640" x2="780" y2="940" stroke="#122b5e" stroke-width="12"/><line x1="640" y1="790" x2="920" y2="790" stroke="#122b5e" stroke-width="12"/>
+ <circle cx="700" cy="700" r="22" fill="#e7eefb"/>
+ <!-- reloj -->
+ <g transform="translate(260 760)"><circle r="95" fill="#e7eefb"/><circle r="80" fill="#fff"/><line x1="0" y1="0" x2="-40" y2="-25" stroke="#0b1b3a" stroke-width="10" stroke-linecap="round"/><line x1="0" y1="0" x2="28" y2="45" stroke="#0a66ff" stroke-width="7" stroke-linecap="round"/><circle r="9" fill="#0b1b3a"/></g>
+ <!-- mesa -->
+ <rect x="140" y="1230" width="800" height="36" rx="14" fill="#38bdf8"/><rect x="200" y="1266" width="24" height="234" fill="#1e3f7a"/><rect x="856" y="1266" width="24" height="234" fill="#1e3f7a"/>
+ <!-- silla vacía -->
+ <rect x="740" y="1060" width="26" height="440" rx="10" fill="#1e3f7a"/><rect x="740" y="1280" width="160" height="26" rx="10" fill="#1e3f7a"/><rect x="880" y="1300" width="20" height="200" fill="#1e3f7a"/>
+ <!-- plato -->
+ <ellipse cx="460" cy="1222" rx="150" ry="26" fill="#e7eefb"/><ellipse cx="460" cy="1212" rx="100" ry="22" fill="#f3c27a"/><ellipse cx="460" cy="1205" rx="60" ry="12" fill="#e7a85c"/>
+ <g id="steamD" fill="none" stroke="#e7eefb" stroke-width="7" stroke-linecap="round"><path d="M420 1170 q-20 -40 0 -80 t0 -80"/><path d="M465 1165 q-20 -40 0 -80 t0 -80"/><path d="M510 1170 q-20 -40 0 -80 t0 -80"/></g>
+ <rect x="0" y="1500" width="1080" height="420" fill="#071331"/>
+</svg>
+<div class="pill" id="pD" style="left:600px;top:1010px">CENA: FRÍA</div>
+</section>
+
+<!-- E · todo a mano (spotlight) -->
+<section class="sc" id="E"><svg class="bg" viewBox="0 0 1080 1920">
+ <defs><linearGradient id="spotE" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7eefb" stop-opacity=".35"/><stop offset="1" stop-color="#e7eefb" stop-opacity=".05"/></linearGradient></defs>
+ <rect width="1080" height="1920" fill="#071331"/>
+ <rect x="490" y="560" width="100" height="40" rx="10" fill="#16305f"/>
+ <path d="M500 600 L300 1500 L780 1500 L580 600 Z" fill="url(#spotE)"/>
+ <ellipse cx="540" cy="1500" rx="250" ry="34" fill="#e7eefb" opacity=".15"/>
+ <g id="perE" transform="translate(540 1220)"></g>
+ <g id="orbitE"></g>
+ <rect x="0" y="1500" width="1080" height="420" fill="#050d24"/>
+</svg>
+<div class="pill" id="e1" style="left:90px;top:760px">VENTAS</div>
+<div class="pill" id="e2" style="left:720px;top:820px">GASTOS</div>
+<div class="pill" id="e3" style="left:110px;top:1080px">INVENTARIO</div>
+<div class="pill" id="e4" style="left:730px;top:1120px">CORTE</div>
+</section>
+
+<!-- F · imagina: punto de venta -->
+<section class="sc" id="F"><svg class="bg" viewBox="0 0 1080 1920">
+ <defs><radialGradient id="glF" cx="1" cy="0" r=".8"><stop offset="0" stop-color="#38bdf8" stop-opacity=".45"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient></defs>
+ <rect width="1080" height="1920" fill="#e6f0ff"/><rect width="1080" height="1920" fill="url(#glF)"/>
+ <g fill="#cbd5e1" id="dotsF"></g>
+ <rect x="0" y="1500" width="1080" height="420" fill="#f8fafc"/>
+ <rect x="120" y="1240" width="840" height="260" rx="20" fill="#0b1b3a"/><rect x="100" y="1220" width="880" height="40" rx="12" fill="#16305f"/>
+ <g id="perF" transform="translate(240 1060)"></g>
+ <!-- tablet -->
+ <g id="tabF" transform="translate(340 900)">
+  <rect width="420" height="300" rx="26" fill="#0b1b3a"/><rect x="16" y="16" width="388" height="268" rx="14" fill="#fff"/>
+  <rect x="16" y="16" width="90" height="268" rx="14" fill="#0b1b3a"/>
+  <rect x="34" y="40" width="40" height="40" rx="10" fill="#0a66ff"/>
+  <g fill="#e2e8f0"><rect x="126" y="40" width="120" height="16" rx="6"/></g>
+  <g id="cardsF"><rect x="126" y="76" width="122" height="80" rx="12" fill="#e6f0ff"/><rect x="262" y="76" width="122" height="80" rx="12" fill="#e6f0ff"/><rect x="126" y="170" width="122" height="80" rx="12" fill="#e6f0ff"/><rect x="262" y="170" width="122" height="80" rx="12" fill="#e6f0ff"/></g>
+  <rect id="tapF" x="126" y="76" width="122" height="80" rx="12" fill="#0a66ff" opacity="0"/>
+  <rect x="620" y="1200" width="0" height="0"/>
+ </g>
+ <rect x="700" y="1200" width="60" height="22" fill="#0b1b3a"/>
+ <!-- cliente -->
+ <g id="cliF" transform="translate(1180 1120)"></g>
+</svg>
+<div class="pill ok" id="pF" style="left:330px;top:760px">✓ COBRO GUARDADO</div>
+</section>
+
+<!-- G · tres columnas -->
+<section class="sc" id="G"><svg class="bg" viewBox="0 0 1080 1920">
+ <rect width="1080" height="1920" fill="#f8fafc"/>
+ <g fill="#cbd5e1" id="dotsG"></g>
+ <rect x="0" y="1500" width="1080" height="420" fill="#e6f0ff"/>
+ <g id="colsG"></g>
+</svg>
+<div class="pill" style="left:118px;top:1530px;font-size:28px" id="g1">EFECTIVO</div>
+<div class="pill" style="left:438px;top:1530px;font-size:28px" id="g2">TARJETA</div>
+<div class="pill" style="left:700px;top:1530px;font-size:28px" id="g3">TRANSFERENCIA</div>
+</section>
+
+<!-- H · cortina baja + corte cuadrado -->
+<section class="sc" id="H"><svg class="bg" viewBox="0 0 1080 1920">
+ <rect width="1080" height="1920" fill="#10275a"/>
+ <rect x="0" y="1500" width="1080" height="420" fill="#071331"/>
+ <rect x="150" y="620" width="780" height="880" fill="#16305f"/>
+ <g id="shutH"><rect x="230" y="680" width="620" height="820" fill="#8ea3c7"/>
+  <g stroke="#6f86ad" stroke-width="6" id="slatsH"></g></g>
+</svg>
+<div id="cardH" style="position:absolute;left:170px;top:880px;width:740px;background:#fff;border-radius:28px;box-shadow:0 30px 70px rgba(2,8,23,.45);padding:40px 46px;z-index:20">
+ <div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:46px;color:#0b1b3a">Corte de caja</b><span style="font-size:22px;font-weight:800;letter-spacing:2px;color:#56657d;background:#e6f0ff;padding:8px 14px;border-radius:999px">EJEMPLO</span></div>
+ <div style="display:flex;justify-content:space-between;font-size:40px;font-weight:600;color:#334155;padding:22px 0 14px;border-bottom:1px solid #e2e8f0"><span>Esperado</span><b style="color:#0f172a">$8,000</b></div>
+ <div style="display:flex;justify-content:space-between;font-size:40px;font-weight:600;color:#334155;padding:14px 0 18px"><span>Contado</span><b style="color:#0f172a">$8,000</b></div>
+ <div id="okH" style="display:flex;justify-content:center;align-items:center;gap:14px;background:#0a66ff;color:#fff;font-size:46px;font-weight:800;border-radius:18px;padding:20px"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Cuadrado</div>
+</div>
+</section>
+
+<!-- I · cena en familia -->
+<section class="sc" id="I"><svg class="bg" viewBox="0 0 1080 1920">
+ <defs><radialGradient id="warmI" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#ffd27a" stop-opacity=".35"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient></defs>
+ <rect width="1080" height="1920" fill="#122b5e"/><rect width="1080" height="1920" fill="url(#warmI)"/>
+ <g transform="translate(540 720)"><circle r="85" fill="#e7eefb"/><circle r="70" fill="#fff"/><line x1="0" y1="0" x2="-36" y2="-22" stroke="#0b1b3a" stroke-width="9" stroke-linecap="round"/><line x1="0" y1="0" x2="25" y2="40" stroke="#0a66ff" stroke-width="6" stroke-linecap="round"/><circle r="8" fill="#0b1b3a"/></g>
+ <g id="famI"></g>
+ <rect x="110" y="1250" width="860" height="40" rx="16" fill="#38bdf8"/><rect x="170" y="1290" width="26" height="210" fill="#1e3f7a"/><rect x="884" y="1290" width="26" height="210" fill="#1e3f7a"/>
+ <g><ellipse cx="300" cy="1244" rx="95" ry="18" fill="#e7eefb"/><ellipse cx="300" cy="1236" rx="60" ry="14" fill="#f3c27a"/>
+    <ellipse cx="540" cy="1244" rx="95" ry="18" fill="#e7eefb"/><ellipse cx="540" cy="1236" rx="60" ry="14" fill="#f3c27a"/>
+    <ellipse cx="780" cy="1244" rx="95" ry="18" fill="#e7eefb"/><ellipse cx="780" cy="1236" rx="60" ry="14" fill="#f3c27a"/></g>
+ <g id="steamI" fill="none" stroke="#e7eefb" stroke-width="6" stroke-linecap="round"><path d="M290 1210 q-16 -30 0 -60 t0 -60"/><path d="M540 1210 q-16 -30 0 -60 t0 -60"/><path d="M790 1210 q-16 -30 0 -60 t0 -60"/></g>
+ <rect x="0" y="1500" width="1080" height="420" fill="#0b1b3a"/>
+</svg>
+<div class="pill ok" id="pI" style="left:440px;top:560px">23:40</div>
+</section>
+
+<!-- J · cierre -->
+<section class="sc" id="J" style="background:radial-gradient(circle at 100% 0%,rgba(56,189,248,.3),rgba(56,189,248,0) 40%),linear-gradient(180deg,#e6f0ff,#f8fafc 70%)">
+ <div id="bigJ" style="position:absolute;left:0;right:0;top:620px;display:flex;flex-direction:column;align-items:center">
+   <img src="logo.svg" style="width:200px;height:200px;border-radius:50px;box-shadow:0 24px 60px rgba(10,102,255,.35)">
+   <div style="font-weight:800;font-size:124px;letter-spacing:-4px;margin-top:30px;color:#0f172a">Paz<span style="color:#0a66ff">OS</span></div>
+   <div id="btnJ" style="margin-top:50px;background:#0a66ff;color:#fff;font-weight:800;font-size:58px;border-radius:999px;padding:26px 60px">Comenta POS</div>
+   <div style="margin-top:28px;font-size:40px;font-weight:600;color:#56657d">y te mandamos la demo de 14 días</div>
+ </div>
+</section>
+
+<div id="cap"></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const clamp=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-x,3), p=(t,a,b)=>clamp((t-a)/(b-a));
+const back=x=>{const c=1.5;x=x-1;return 1+(c+1)*x*x*x+c*x*x};
+const NS='http://www.w3.org/2000/svg';
+function person(g,{skin='#c68a5e',hair='#1f1a17',shirt='#0a66ff',apron='#0b1b3a',scale=1,id=''}){
+  g.innerHTML=`<g transform="scale(${scale})">
+   <rect x="-34" y="150" width="26" height="150" rx="12" fill="#0b1b3a"/><rect x="8" y="150" width="26" height="150" rx="12" fill="#0b1b3a"/>
+   <rect x="-70" y="10" width="140" height="170" rx="46" fill="${shirt}"/>
+   ${apron?`<rect x="-46" y="70" width="92" height="110" rx="18" fill="${apron}"/>`:''}
+   <g id="${id}armL"><rect x="-96" y="20" width="30" height="130" rx="15" fill="${shirt}" transform="rotate(12 -81 30)"/></g>
+   <g id="${id}armR"><rect x="66" y="20" width="30" height="130" rx="15" fill="${shirt}" transform="rotate(-12 81 30)"/></g>
+   <rect x="-16" y="-14" width="32" height="30" fill="${skin}"/>
+   <circle cx="0" cy="-60" r="58" fill="${skin}"/>
+   <path d="M-58 -64 q0 -58 58 -58 q58 0 58 58 q-30 -26 -58 -26 q-28 0 -58 26Z" fill="${hair}"/>
+   <circle cx="-20" cy="-56" r="6" fill="#0b1b3a"/><circle cx="20" cy="-56" r="6" fill="#0b1b3a"/>
+   <path id="${id}mouth" d="M-16 -30 q16 -8 32 0" stroke="#0b1b3a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>`;
+}
+person($('perB'),{id:'b'}); person($('perE'),{id:'e'}); person($('perF'),{id:'f',scale:.95});
+person($('cliF'),{id:'c',skin:'#e0ac7e',hair:'#6b4226',shirt:'#38bdf8',apron:null,scale:.9});
+(()=>{const f=$('famI');[[300,'#c68a5e','#1f1a17','#0a66ff','#0b1b3a',1],[540,'#e0ac7e','#6b4226','#38bdf8',null,.95],[780,'#b8784f','#1f1a17','#e7eefb',null,.75]].forEach(([x,s,h,sh,ap,sc],i)=>{const g=document.createElementNS(NS,'g');g.setAttribute('transform',`translate(${x} ${1040+(1-sc)*120})`);f.appendChild(g);person(g,{skin:s,hair:h,shirt:sh,apron:ap,scale:sc,id:'i'+i})});
+ ['i0mouth','i1mouth','i2mouth'].forEach(m=>$(m).setAttribute('d','M-18 -34 q18 16 36 0'));})();
+(()=>{for(const id of ['dotsF','dotsG']){const g=$(id);for(let y=620;y<1480;y+=48)for(let x=40;x<1060;x+=48){const c=document.createElementNS(NS,'circle');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',3);g.appendChild(c)}}})();
+(()=>{const g=$('slatsH');for(let y=720;y<1500;y+=40){const l=document.createElementNS(NS,'line');l.setAttribute('x1',230);l.setAttribute('x2',850);l.setAttribute('y1',y);l.setAttribute('y2',y);g.appendChild(l)}})();
+(()=>{const g=$('billsB');for(let i=0;i<5;i++){const r=document.createElementNS(NS,'g');r.innerHTML='<rect x="-70" y="-36" width="140" height="72" rx="10" fill="#cfe3d4" stroke="#8fb39a" stroke-width="5"/><circle r="18" fill="none" stroke="#8fb39a" stroke-width="5"/>';r.id='bb'+i;g.appendChild(r)}})();
+(()=>{const g=$('colsG');const cols=[[180,'#0a66ff'],[470,'#38bdf8'],[770,'#0b1b3a']];cols.forEach(([x,c],i)=>{const e=document.createElementNS(NS,'g');e.innerHTML=`<rect x="${x-110}" y="700" width="220" height="800" rx="26" fill="#e6f0ff" stroke="#cbd5e1" stroke-width="4"/><rect id="fill${i}" x="${x-96}" y="1486" width="192" height="0" rx="18" fill="${c}"/><g id="ic${i}" transform="translate(${x} 640)"></g>`;g.appendChild(e)});
+ $('ic0').innerHTML='<rect x="-60" y="-34" width="120" height="68" rx="10" fill="#cfe3d4" stroke="#8fb39a" stroke-width="5"/><circle r="16" fill="none" stroke="#8fb39a" stroke-width="5"/>';
+ $('ic1').innerHTML='<rect x="-62" y="-40" width="124" height="80" rx="12" fill="#38bdf8"/><rect x="-62" y="-20" width="124" height="16" fill="#0b1b3a"/><rect x="-46" y="14" width="40" height="10" rx="4" fill="#fff"/>';
+ $('ic2').innerHTML='<rect x="-34" y="-56" width="68" height="112" rx="14" fill="#0b1b3a"/><rect x="-26" y="-44" width="52" height="80" rx="6" fill="#e6f0ff"/><path d="M-12 -4 h24 m-8 -8 l8 8 l-8 8" stroke="#0a66ff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>';})();
+
+// escenas y textos (tiempos de la voz)
+const SC=[['A',0],['B',5.30],['C',11.65],['D',16.12],['E',18.10],['F',21.48],['G',25.30],['H',28.76],['I',32.02],['J',34.30]];
+const CAP=[ // [inicio, fin, palabras, claves, tema]
+ [0,2.05,'Mira. Son las once cuarenta.',['once','cuarenta.'],'dark'],
+ [2.10,5.25,'La cortina ya está abajo, pero tú sigues adentro.',['adentro.'],'dark'],
+ [5.40,8.80,'Cuentas los billetes una vez. Dos. Tres.',['Dos.','Tres.'],'dark'],
+ [8.90,11.60,'Y otra vez faltan $350.',['$350.'],'dark'],
+ [11.70,16.05,'Revisas la libreta: tachones, flechas y un «luego lo anoto».',['tachones,','flechas'],'dark'],
+ [16.15,18.05,'En tu casa, la cena se enfría.',['enfría.'],'dark'],
+ [18.15,21.40,'No es descuido. Es que todo lo llevas tú, a mano.',['a','mano.'],'dark'],
+ [21.55,25.20,'Ahora imagina que cada cobro se guarda solo.',['se','guarda','solo.'],'light'],
+ [25.35,28.70,'Efectivo, tarjeta y transferencia, ya separados.',['separados.'],'light'],
+ [28.82,31.95,'Bajas la cortina, revisas el corte, y ya cuadró.',['cuadró.'],'dark'],
+ [32.10,34.20,'Y a las once cuarenta, ya estás cenando.',['cenando.'],'dark'],
+ [34.40,37.40,'',[],'light']];
+window.DUR=37.35;
+let lastCap=-1;
+function caption(T){
+  const i=CAP.findIndex(c=>T>=c[0]&&T<c[1]); const el=$('cap');
+  if(i<0||!CAP[i][2]){el.innerHTML='';lastCap=-1;return}
+  const [a,b,txt,keys,th]=CAP[i];
+  if(i!==lastCap){el.className=th;el.innerHTML=txt.split(' ').map(w=>keys.includes(w)?`<b>${w}</b>`:`<span>${w}</span>`).join(' ');lastCap=i}
+  const ws=[...el.children]; const span=Math.max(.6,(b-a)*.78);
+  ws.forEach((w,k)=>{const t0=a+span*k/ws.length; const x=p(T,t0,t0+.18); w.style.opacity=x; w.style.transform=`translateY(${(1-ease(x))*18}px)`});
+  el.style.opacity=1-p(T,b-.12,b);
+}
+window.render=function(T){
+  let cur='A',t0=0; SC.forEach(([id,a])=>{if(T>=a){cur=id;t0=a}});
+  SC.forEach(([id])=>$(id).style.display=id==cur?'block':'none');
+  const t=T-t0; caption(T);
+  if(cur=='A'){const z=1+.08*ease(p(t,0,5.3)); $('A').firstElementChild.style.transform=`scale(${z})`; $('A').firstElementChild.style.transformOrigin='50% 75%';
+     $('slit').setAttribute('opacity',.6+.4*Math.sin(t*6)); const pA=$('pA'); const k=p(t,.7,1.0); pA.style.opacity=k; pA.style.transform=`scale(${.7+.3*(k>0?back(k):0)})`}
+  if(cur=='B'){const n=t<2.1?1:(t<2.55?2:3); const pB=$('pB');
+     if(T<8.9){pB.className='pill';pB.textContent='CONTEO '+n} else {pB.className='pill red';pB.textContent='FALTANTE: −$350'}
+     pB.style.opacity=p(t,.1,.35); const sh=T>8.9&&T<9.6?Math.sin(T*50)*8:0; pB.style.transform=`translateX(${sh}px)`;
+     for(let i=0;i<5;i++){const ph=((t*1.6)+i*.2)%1; const g=$('bb'+i); const x=760-ph*420, y=1205-Math.sin(ph*Math.PI)*60; g.setAttribute('transform',`translate(${x} ${y}) rotate(${ph*40-20})`); g.setAttribute('opacity',T<8.9?1:Math.max(0,1-p(T,8.9,9.3)))}
+     $('barmR').setAttribute('transform',`rotate(${-40+Math.sin(t*10)*14} 81 30)`);
+     $('bmouth').setAttribute('d',T<8.9?'M-16 -30 q16 -8 32 0':'M-16 -26 q16 -14 32 0')}
+  if(cur=='C'){const g=$('nbC'); g.setAttribute('transform',`rotate(${-5+2*ease(p(t,0,4))} 540 1000) translate(0 ${30*(1-ease(p(t,0,.5)))})`);
+     [...$('tachC').children].forEach((pt,i)=>{const L=pt.getTotalLength();pt.style.strokeDasharray=L;pt.style.strokeDashoffset=L*(1-ease(p(t,.2+i*.42,.6+i*.42)))});
+     $('luegoC').setAttribute('opacity',p(t,2.9,3.3));
+     const tp=Math.min(5,Math.floor(t/.42)); const pts=[[305,675],[305,690],[305,945],[560,760],[470,1040],[300,1125],[700,1260]];
+     const [px,py]=pts[Math.min(6,tp+1)]; $('penC').setAttribute('transform',`translate(${px+Math.sin(t*20)*20} ${py-14}) rotate(-35)`)}
+  if(cur=='D'){$('steamD').setAttribute('opacity',Math.max(0,.8-p(t,0,1.8)*.8)); $('steamD').setAttribute('transform',`translate(0 ${-t*20})`); const k=p(t,.4,.7); $('pD').style.opacity=k; $('pD').style.transform=`scale(${.7+.3*(k>0?back(k):0)})`}
+  if(cur=='E'){['e1','e2','e3','e4'].forEach((e,i)=>{const k=p(t,.15+i*.35,.45+i*.35);const el=$(e);el.style.opacity=k;el.style.transform=`translateY(${Math.sin(t*2+i)*12}px) scale(${.7+.3*(k>0?back(k):0)})`});
+     $('earmL').setAttribute('transform',`rotate(${30+Math.sin(t*3)*6} -81 30)`); $('earmR').setAttribute('transform',`rotate(${-30-Math.sin(t*3)*6} 81 30)`); $('emouth').setAttribute('d','M-16 -26 q16 -14 32 0');
+     $('perE').setAttribute('transform',`translate(540 ${1220+Math.sin(t*3)*4})`)}
+  if(cur=='F'){const cx=1180-ease(p(t,0,1.2))*290; $('cliF').setAttribute('transform',`translate(${cx} 1120)`);
+     const tap=p(t,1.4,1.6)*(1-p(t,2.0,2.4)); $('tapF').setAttribute('opacity',tap);
+     $('farmR').setAttribute('transform',`rotate(${-60+20*Math.sin(p(t,1.2,1.6)*Math.PI)} 81 30)`); $('fmouth').setAttribute('d','M-18 -34 q18 14 36 0'); $('cmouth').setAttribute('d','M-18 -34 q18 14 36 0');
+     const k=p(t,1.6,1.9); $('pF').style.opacity=k; $('pF').style.transform=`scale(${.7+.3*(k>0?back(k):0)})`;
+     $('tabF').setAttribute('transform',`translate(340 ${900+(1-ease(p(t,0,.5)))*80})`)}
+  if(cur=='G'){[0,1,2].forEach(i=>{const h=560*ease(p(t,.2+i*.9,1.4+i*.9)); const f=$('fill'+i); f.setAttribute('y',1486-h); f.setAttribute('height',h);
+     $('ic'+i).setAttribute('transform',`translate(${[180,470,770][i]} ${640+Math.sin(t*3+i)*10})`); const pg=$('g'+(i+1)); pg.style.opacity=p(t,.2+i*.9,.5+i*.9)})}
+  if(cur=='H'){const k=ease(p(t,0,1.0)); $('shutH').setAttribute('transform',`translate(0 ${-820*(1-k)})`); const c=$('cardH'); const kk=p(t,1.1,1.45); c.style.opacity=kk; c.style.transform=`scale(${.7+.3*(kk>0?back(kk):0)})`;
+     const o=p(t,1.9,2.2); $('okH').style.transform=`scale(${.8+.2*(o>0?back(o):0)})`; $('okH').style.opacity=o}
+  if(cur=='I'){$('steamI').setAttribute('opacity',.5+.3*Math.sin(t*4)); $('steamI').setAttribute('transform',`translate(0 ${-(t*15)%30})`); const k=p(t,.2,.5); $('pI').style.opacity=k;
+     $('i0armR').setAttribute('transform',`rotate(${-50+10*Math.sin(t*5)} 81 30)`)}
+  if(cur=='J'){const k=p(t,0,.5); $('bigJ').style.opacity=k; $('bigJ').style.transform=`scale(${.8+.2*(k>0?back(k):0)})`; $('btnJ').style.transform=`scale(${1+.05*Math.max(0,Math.sin((t-.8)*5))*(t>.8?1:0)})`}
+};
+render(0);
+</script></body></html>
