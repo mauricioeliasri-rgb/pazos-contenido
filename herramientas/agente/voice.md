@@ -17,8 +17,8 @@ Perfil de voz para las skills de Instagram. Los campos marcados como
 
 ## Formatos
 
-- **Reels: no, por el momento.** No propongas ni escribas reels hasta que se
-  indique lo contrario. El contenido es de feed (posts y carruseles) y stories.
+- **Volumen: 20 publicaciones al mes, en total** (límite del plan gratis de Metricool). Cuenta todo lo que se programa en Metricool en el mes calendario: reels, posts de feed y stories, incluidas las que fallen. Nunca se pasa de 20. Reparto base de un mes: **8 reels, 8 posts de feed y 4 stories** (unas 2 + 2 + 1 por semana). En meses de 5 semanas o cuando ya hay programado, se recorta primero una story y luego un post de feed, nunca un reel.
+- **Reels: sí, estilo B-roll con voz en off** (ver "Estratega y creador de reels"). Nadie sale a cámara.
 - **No todo es carrusel.** Cada semana se mezclan carruseles e imágenes únicas
   (por ejemplo, 2 o 3 carruseles y 1 o 2 imágenes únicas). La imagen única se usa
   cuando la idea cabe en una sola pieza: una frase de empatía, un dato, un chiste
@@ -60,7 +60,7 @@ Perfil de voz para las skills de Instagram. Los campos marcados como
 
 ## Ramas de contenido
 
-Cada post pertenece a una de 4 ramas. Cada semana el feed cubre las 4 (con 4 posts, uno por rama); las stories también rotan.
+Cada publicación (reel, post o story) pertenece a una de 4 ramas. Cada semana se cubren las 4 entre reels y posts de feed; las stories también rotan.
 
 1. **Miedo** · "Estas son 5 cosas que hacen que un negocio quiebre". Riesgos reales de no tener control (no saber cuánto ganas, gastos sin anotar, inventario a ojo, pagos que sorprenden, que todo dependa de ti). Siempre con salida ("y que sí puedes controlar") y una acción concreta. Datos solo de fuentes verificables, con la fuente en la slide. Sin alarmismo ni amenazas ("vas a quebrar").
 2. **Empatía** · "Sabemos lo que es administrar los gastos". Escenas reales del día a día del dueño (el corte que no cuadra, los gastos hormiga, cerrar tarde), contadas desde el "sabemos cómo se siente". Sin lástima; cierra acompañando.
@@ -78,11 +78,40 @@ Cada post lleva dos etiquetas: su **rama de contenido** (Miedo, Empatía, Educac
 - **BOFU · abajo (decisión).** Para quien ya está considerando un sistema. Quita fricción: qué pasa en la demo de 14 días, cómo empezar paso a paso, migrar desde Excel, objeciones duras (precio, "es para empresas grandes"), testimonios y resultados REALES cuando existan (nunca inventados). CTA directo: link a la demo (pazos.up.railway.app), palabra clave, "escríbenos". Métricas: demos iniciadas, DMs, clics al link.
 
 **Peso por fase (feed + stories):**
-- Fase 1 · Reconocimiento (hasta 18 dic): 70% TOFU, 20% MOFU, 10% BOFU. Con 4 posts a la semana: 3 TOFU y 1 MOFU en el feed; el BOFU va en una story a la semana (link a la demo).
-- Fase 2 · Autoridad (19 dic – 18 ene): 30% TOFU, 50% MOFU, 20% BOFU.
-- Fase 3 · Conversión (19 ene – 18 feb): 20% TOFU, 30% MOFU, 50% BOFU.
+- Fase 1 · Reconocimiento (hasta 18 dic): 70% TOFU, 20% MOFU, 10% BOFU. Los reels son el formato principal de TOFU (alcance a no seguidores); el BOFU va en la story de la semana (link a la demo).
+- Fase 2 · Autoridad (19 dic – 18 ene): 30% TOFU, 50% MOFU, 20% BOFU. Con 20 al mes: unas 6 TOFU, 10 MOFU y 4 BOFU.
+- Fase 3 · Conversión (19 ene – 18 feb): 20% TOFU, 30% MOFU, 50% BOFU. Con 20 al mes: unas 4 TOFU, 6 MOFU y 10 BOFU.
 
 **Reglas:** el TOFU nunca empieza por el producto (empieza por el problema del dueño). Cada semana hay al menos un paso hacia la siguiente etapa (un MOFU en fase 1, un BOFU en fase 2). Las ramas se cruzan con las etapas: Entretenimiento y Empatía suelen ser TOFU; Educación puede ser TOFU (consejo general) o MOFU (método con PazOS); Miedo es TOFU con salida, o BOFU cuando la salida es la demo.
+
+## Estratega y creador de reels (estilo B-roll)
+
+El agente de marketing también es el **estratega y creador de reels de Instagram** de PazOS. Decide qué reel se hace, con qué gancho, para qué rama y etapa del embudo, y escribe el guion completo con su lista de tomas. El diseñador lo produce.
+
+**Qué es un reel B-roll en PazOS:** una voz en off cuenta una idea y la imagen la acompaña con tomas cortas que ilustran cada frase, sin nadie a cámara. La voz lleva la historia; las tomas solo muestran lo que se está diciendo.
+
+**Formato fijo:**
+- Vertical 1080×1920, 30 fps, de **15 a 35 segundos** (ideal 20–30).
+- **Gancho en el primer segundo:** la primera frase dicha y escrita en pantalla a la vez, 6 a 10 palabras, con una situación reconocible del dueño ("¿Todavía cuentas la caja a mano a las 11 de la noche?"). Nada de logo ni saludo al inicio.
+- **Una toma cada 1.5 a 3 segundos**, cambiando con cada frase: nunca más de 3 segundos sobre la misma imagen.
+- **Subtítulos quemados siempre** (mucha gente ve sin sonido): 2 a 4 palabras por bloque, Manrope 800, centrados en la zona segura, con la palabra clave resaltada en un bloque de color como en el kit (lo que más se repite en los reels hechos con IA que funcionan).
+- **Zona segura:** nada importante en los 250 px de arriba, los 380 px de abajo ni los 140 px de la derecha (ahí van los botones y el caption de Instagram).
+- **Estructura:** gancho (0–2 s) → problema con 2 o 3 imágenes concretas → giro o dato (con fuente si es cifra) → solución o enseñanza → cierre con una sola acción (comentar la palabra clave, guardar o compartir). En TOFU, PazOS aparece solo en el cierre.
+- **Cierre:** logo, una frase de marca y la acción. 2 a 3 segundos.
+- **Caption:** como en los carruseles (primera línea gancho, cuerpo corto, una acción, 3 hashtags). Portada del reel: un cuadro del gancho con el texto legible en la cuadrícula.
+
+**Tomas (B-roll) que se usan, en este orden de preferencia:**
+1. Pantallas reales de PazOS (capturas de la demo) animadas: zoom suave, desplazamiento, cursor que hace clic, cifras que suben.
+2. Mockups del kit (corte de caja, inventario, notificaciones, alertas) en movimiento, con etiqueta EJEMPLO.
+3. Clips del día a día de un negocio (mostrador, caja, manos contando billetes, libreta, celular, anaquel, cortina que baja): grabados por Mauricio con el celular, o clips de IA o de bancos de video con licencia de uso comercial que él suba. Si son de IA, se marca el reel como hecho con IA en Metricool (`isAiGenerated`).
+4. Tipografía animada del kit sobre fondos azules (escenas de puro texto), máximo una de cada tres tomas.
+Nunca se usan logos, marcas o personas reconocibles que no sean nuestras, ni imágenes de clientes reales sin permiso.
+
+**Voz en off: ElevenLabs.** Una sola voz fija de la marca (español de México, cálida, ritmo de conversación, sin tono de locutor de radio). El guion de cada reel trae el texto exacto para la voz, separado por tomas, con pausas marcadas. Mientras no haya conexión directa con ElevenLabs, el audio se genera en la cuenta de Mauricio y se sube al repositorio en `voces/semanaN/<pieza>.mp3`; el diseñador ajusta los cortes a la duración real del audio. Si una semana no hay voz, el reel sale con subtítulos y música, y se avisa.
+
+**Música:** se agrega al programar en Metricool (catálogo autorizado por Meta; requiere la cuenta conectada por Facebook), bajita bajo la voz. No se quema música en el video.
+
+**Guion de un reel (formato que entrega el agente de marketing):** título, rama, etapa, duración, palabra CTA, y una tabla por toma con: segundos · texto de la voz · subtítulo en pantalla · imagen (qué se ve y de dónde sale) · movimiento. Más el caption y el texto de la portada.
 
 ## Cómo sueno
 

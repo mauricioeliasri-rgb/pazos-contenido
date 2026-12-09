@@ -6,7 +6,7 @@ Roles:
 - **Agente de marketing:** dueño del plan (hoja de Sheets + guion). Sigue `agente/voice.md`: estrategia de 3 fases, 4 ramas (Miedo, Empatía, Educación, Entretenimiento) y embudo (TOFU, MOFU, BOFU).
 - **Diseñador de contenido:** crea las piezas con el kit de marca y las programa.
 
-Reglas que nunca cambian: sin reels; nunca inventar resultados, clientes ni testimonios; solo funciones reales de PazOS; datos con fuente verificable; tono de aliado, de tú; sin rayas largas (—) en los textos que se publican.
+Reglas que nunca cambian: máximo 20 publicaciones al mes en Metricool (todo cuenta: reels, posts y stories); reels solo estilo B-roll, sin nadie a cámara; nunca inventar resultados, clientes ni testimonios; solo funciones reales de PazOS; datos con fuente verificable; tono de aliado, de tú; sin rayas largas (—) en los textos que se publican.
 
 ---
 
@@ -16,7 +16,7 @@ Reglas que nunca cambian: sin reels; nunca inventar resultados, clientes ni test
 # repo (pide acceso de escritura con add_repo si no está en la sesión: owner mauricioeliasri-rgb, repo pazos-contenido)
 git clone https://github.com/mauricioeliasri-rgb/pazos-contenido.git /home/claude/pazos-contenido
 mkdir -p /home/claude/pazos ~/.claude/instagram
-cp -r /home/claude/pazos-contenido/herramientas/kit /home/claude/pazos-contenido/herramientas/semana* /home/claude/pazos/
+cp -r /home/claude/pazos-contenido/herramientas/kit /home/claude/pazos-contenido/herramientas/semana* /home/claude/pazos-contenido/herramientas/reels /home/claude/pazos/
 cp /home/claude/pazos-contenido/herramientas/agente/*.md ~/.claude/instagram/
 pip install --break-system-packages playwright pillow >/dev/null 2>&1
 ls /usr/bin/google-chrome || python3 -m playwright install chromium
@@ -35,10 +35,11 @@ Hoja del plan: `https://claude.ai/artifact/8AtS9naVAhAYHD1mEKqhsB` (slug `3a115c
 - **Hay filas y guion** (`herramientas/semanaN/guion_semanaN.md`): úsalos.
 - **Hay filas pero no guion:** escribe el guion completo con el formato de `herramientas/semana2/guion_semana2.md` (todas las slides, texto exacto, visual por slide, caption por post).
 - **No hay filas:** el agente de marketing planea la semana primero:
-  - 4 posts de feed (lun y mar 8:00, jue 8:00, sáb 9:00) + 3 stories (dom 12:00, mié 13:00, vie 13:00).
+  - **Presupuesto del mes primero:** con `getScheduledPosts` cuenta todo lo programado o publicado en cada mes calendario que toque la semana objetivo. El mes nunca pasa de 20. Reparto base mensual: 8 reels, 8 posts de feed y 4 stories (unas 2 + 2 + 1 por semana). Si no alcanza, recorta primero stories, luego posts de feed, al final reels.
+  - Horarios: reels mar y jue 19:00 (o sáb 9:00), posts de feed lun y vie 8:00, story mié 13:00. Ajusta si el presupuesto obliga.
   - Las 4 ramas, una por post.
   - Mezcla del embudo según la fase de la fecha (voice.md): Fase 1 hasta 18 dic: 3 TOFU + 1 MOFU en feed y 1 BOFU en stories; Fase 2 (19 dic – 18 ene): 30/50/20; Fase 3 (19 ene – 18 feb): 20/30/50.
-  - 2 o 3 carruseles de 5–7 slides y 1 o 2 imágenes únicas.
+  - Posts de feed: carruseles de 5–7 slides o imágenes únicas. Reels: guion B-roll completo con tabla de tomas, texto para la voz (ElevenLabs), subtítulos, caption y portada (ver voice.md, "Estratega y creador de reels").
   - Palabra clave CTA (Negocio, Administración, ERP, POS) según la fase.
   - Temas de temporada (fechas, quincena, cuesta de enero, etc.) y lo que contestó la gente en stories si hay datos.
   - Agrega las filas a la hoja con Estado "Por hacer" y escribe el guion.
@@ -52,6 +53,8 @@ Lanza un subagente diseñador con el guion, voice.md y el kit. Instrucciones fij
 - Paleta solo azul; composición tech; feed en ajedrez (alterna claras y azul profundo, sin repetir fondo en portadas seguidas, considerando la última semana publicada); una plantilla distinta por post, inspirada en pantallas reales de PazOS; mockups solo de funciones reales con etiqueta EJEMPLO; sin etiquetas de sección sobre el titular.
 - Chequeos obligatorios: texto renderizado idéntico al guion; posts 1080×1350, stories 1080×1920; márgenes 120px (stories 250/90 y hueco para sticker); letra ≥30px fuera de mockups; contraste ≥4.5:1 (≥3:1 en 32px+); fuentes Manrope y Instrument Serif cargadas.
 - Salida: JPG calidad 90 en `/home/claude/pazos/semanaN/final/` con nombres `<dia><dd>_<tema>_NN.jpg` (stories `<dia><dd>_story_<tema>.jpg`) y `revision.png` con todas las miniaturas por post.
+
+**Reels (B-roll):** se renderizan como en `herramientas/reels/prueba/` (HTML animado por tiempo con `render(t)`, capturas JPEG por cuadro con Playwright, un MP4 por escena con ffmpeg `libx264 -crf 18 -preset veryfast`, unión con concat y `-c copy`). Voz: si existe `voces/semanaN/<pieza>.mp3` en el repo, se usa y los cortes se ajustan a su duración (ffprobe); si no, el reel sale sin voz y se avisa. Sin música quemada (se agrega en Metricool). Subtítulos quemados, zona segura (250 px arriba, 380 px abajo, 140 px a la derecha). Salida `<dia><dd>_reel_<tema>.mp4` (H.264, AAC, 1080×1920, 30 fps, `-movflags +faststart`) y una portada JPG. Revisa 4 cuadros del MP4 final.
 
 Revisa `revision.png` a simple vista antes de seguir. Si algo no cumple, pide la corrección al diseñador.
 
@@ -67,6 +70,7 @@ Revisa `revision.png` a simple vista antes de seguir. Si algo no cumple, pide la
 Marca "paz.o.s", `blogId` 8097261, zona `America/Mexico_City`.
 - Primero `getScheduledPosts` de la semana objetivo: no dupliques lo que ya esté programado.
 - Feed (carrusel o imagen única): `instagramData.type` "POST", `autoPublish` true, `text` = caption, `mediaAltText` con la portada descrita.
+- Reels: `type` "REEL", `autoPublish` true, `text` = caption, `showReelOnFeed` true, `videoThumbnailUrl` = portada JPG. Si el reel usa clips hechos con IA, `isAiGenerated` true. Música: si la cuenta está conectada por Facebook, `audioConfiguration.audioId` con un término de búsqueda (tema o canción del catálogo) y `audioVolume` bajo (20–30) para que no tape la voz; si Metricool lo rechaza, programa sin música y avisa.
 - Stories: `type` "STORY", sin `text`. `autoPublish` **false** si la story lleva sticker (encuesta, quiz, preguntas, link): llega aviso a la app de Metricool para agregarlo. `true` si no lleva sticker.
 - Guarda los `plannerUrl`.
 
