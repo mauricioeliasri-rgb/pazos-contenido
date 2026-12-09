@@ -1,7 +1,7 @@
 # Plan PazOS · Fase 1 Reconocimiento "Te entendemos"
 
 Calendario en Sheets: https://claude.ai/artifact/8AtS9naVAhAYHD1mEKqhsB
-Desde el 9 dic 2026: 20 publicaciones al mes en total (plan gratis de Metricool): 8 reels B-roll con voz de ElevenLabs, 8 posts de feed y 4 stories. Diciembre ya tiene 18 programadas (1–18 dic): del 19 al 31 dic solo quedan 2.
+Desde el 9 dic 2026: 20 publicaciones al mes en total (plan gratis de Metricool): 8 reels B-roll con voz de ElevenLabs, 8 posts de feed y 4 stories. Posts y reels intercalados: lun post · mar reel · mié story · jue post · sáb reel. Diciembre ya tiene 18 programadas (1–18 dic): del 19 al 31 dic solo quedan 2 (un reel y un post, intercalados).
 Cada post lleva RAMA (Miedo, Empatía, Educación, Entretenimiento) y ETAPA del embudo (TOFU, MOFU, BOFU).
 Mezcla fase 1: 3 TOFU + 1 MOFU en el feed, 1 BOFU en stories por semana.
 

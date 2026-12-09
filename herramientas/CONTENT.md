@@ -36,7 +36,7 @@ Hoja del plan: `https://claude.ai/artifact/8AtS9naVAhAYHD1mEKqhsB` (slug `3a115c
 - **Hay filas pero no guion:** escribe el guion completo con el formato de `herramientas/semana2/guion_semana2.md` (todas las slides, texto exacto, visual por slide, caption por post).
 - **No hay filas:** el agente de marketing planea la semana primero:
   - **Presupuesto del mes primero:** con `getScheduledPosts` cuenta todo lo programado o publicado en cada mes calendario que toque la semana objetivo. El mes nunca pasa de 20. Reparto base mensual: 8 reels, 8 posts de feed y 4 stories (unas 2 + 2 + 1 por semana). Si no alcanza, recorta primero stories, luego posts de feed, al final reels.
-  - Horarios: reels mar y jue 19:00 (o sáb 9:00), posts de feed lun y vie 8:00, story mié 13:00. Ajusta si el presupuesto obliga.
+  - **Intercala posts y reels:** nunca dos reels ni dos posts seguidos en el feed, contando lo último publicado de la semana anterior. Semana tipo: lun 8:00 post · mar 19:00 reel · mié 13:00 story · jue 8:00 post · sáb 9:00 reel. Si el presupuesto obliga a quitar algo, quita en pares (un post y un reel) o la story, para no romper el intercalado.
   - Las 4 ramas, una por post.
   - Mezcla del embudo según la fase de la fecha (voice.md): Fase 1 hasta 18 dic: 3 TOFU + 1 MOFU en feed y 1 BOFU en stories; Fase 2 (19 dic – 18 ene): 30/50/20; Fase 3 (19 ene – 18 feb): 20/30/50.
   - Posts de feed: carruseles de 5–7 slides o imágenes únicas. Reels: guion B-roll completo con tabla de tomas, texto para la voz (ElevenLabs), subtítulos, caption y portada (ver voice.md, "Estratega y creador de reels").

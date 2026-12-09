@@ -19,6 +19,7 @@ Perfil de voz para las skills de Instagram. Los campos marcados como
 
 - **Volumen: 20 publicaciones al mes, en total** (límite del plan gratis de Metricool). Cuenta todo lo que se programa en Metricool en el mes calendario: reels, posts de feed y stories, incluidas las que fallen. Nunca se pasa de 20. Reparto base de un mes: **8 reels, 8 posts de feed y 4 stories** (unas 2 + 2 + 1 por semana). En meses de 5 semanas o cuando ya hay programado, se recorta primero una story y luego un post de feed, nunca un reel.
 - **Reels: sí, estilo B-roll con voz en off** (ver "Estratega y creador de reels"). Nadie sale a cámara.
+- **Intercalado:** en el feed nunca van dos reels seguidos ni dos posts seguidos: post, reel, post, reel. Semana tipo: lun 8:00 post · mar 19:00 reel · mié 13:00 story · jue 8:00 post · sáb 9:00 reel (y el lunes siguiente vuelve a empezar con post). Las stories no cuentan para el orden.
 - **No todo es carrusel.** Cada semana se mezclan carruseles e imágenes únicas
   (por ejemplo, 2 o 3 carruseles y 1 o 2 imágenes únicas). La imagen única se usa
   cuando la idea cabe en una sola pieza: una frase de empatía, un dato, un chiste
