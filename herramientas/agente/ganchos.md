@@ -42,6 +42,9 @@ Un gancho nuevo entra con el siguiente ID libre (H6, H7…; P7…) y su estructu
 - Retención: **IGRE27** % promedio visto, **IGRE24** tiempo promedio.
 - Intención: **IGRE21** compartidos, **IGRE12** guardados, **IGRE07** comentarios, **IGRE29** reposts.
 - Para identificar el reel: **IGRE02** fecha y hora, **IGRE06** URL, **IGRE03** texto.
+- Un reel que también salió en TikTok lleva dos filas en la bitácora, una por red. El veredicto de un gancho se decide con Instagram; TikTok confirma o contradice y se anota en la clasificación.
+
+**TikTok** (red tiktok, conector posts): **TKPO07** vistas, **TKPO11** alcance, **TKPO15** tiempo promedio visto y **TKPO13** % que lo ve completo (TikTok no da el dato de los primeros 3 s: estas dos son su señal de gancho), **TKPO16** % de vistas que vienen de «Para ti», **TKPO10** compartidos, **TKPO23** guardados, **TKPO09** comentarios; **TKPO02** fecha, **TKPO03** URL, **TKPO05** descripción. El múltiplo de TikTok se calcula solo contra videos de TikTok.
 
 **Posts del feed** (conector posts): **IGPO28** vistas, **IGPO14** alcance, **IGPO15** guardados, **IGPO27** compartidos, **IGPO08** comentarios, **IGPO29** seguidores ganados, **IGPO13** likes; **IGPO02** fecha, **IGPO06** URL, **IGPO03** texto.
 
@@ -64,7 +67,7 @@ Después de 2 usos (máximo 3):
 
 Más reciente arriba. Una fila por pieza medida a los 7 días.
 
-| Publicada | Pieza | Formato | Gancho | Vistas | Alcance | Pasa 3 s | Salta 3 s | Retención | Compartidos | Guardados | Comentarios | Seguidores | Múltiplo | Nota |
+| Publicada | Pieza | Formato (red) | Gancho | Vistas | Alcance | Pasa 3 s | Salta 3 s | Retención | Compartidos | Guardados | Comentarios | Seguidores | Múltiplo | Nota |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-08 | [Libreta, Excel o sistema](https://www.instagram.com/p/DgsLKEhDUqo/) | Carrusel | P6 | 5 | 2 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada (aviso de Instagram del 7 dic) |
 | 2026-12-07 | [La semana de un dueño en diciembre](https://www.instagram.com/p/DgpmiI_Clyb/) | Carrusel | P5 | 12 | 4 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada |

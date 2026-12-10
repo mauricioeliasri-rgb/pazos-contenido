@@ -1,7 +1,7 @@
 # Plan PazOS · Fase 1 Reconocimiento "Te entendemos"
 
 Calendario en Sheets: https://claude.ai/artifact/8AtS9naVAhAYHD1mEKqhsB
-Desde el 9 dic 2026: 20 publicaciones al mes en total (plan gratis de Metricool): 8 reels animados en flat vector con escenarios (voz de Silverio en ElevenLabs, o versión sin voz con texto en pantalla), 8 posts de feed y 4 stories. Todo en español de México. Posts y reels intercalados: lun post · mar reel · mié story · jue post · sáb reel. Diciembre ya tiene 18 programadas (1–18 dic): del 19 al 31 dic solo quedan 2 (un reel y un post, intercalados).
+Desde el 10 dic 2026: 20 publicaciones al mes en total entre todas las redes (plan gratis de Metricool; cada red cuenta aparte y solo cuenta lo publicado): 8 reels en Instagram (animados en flat vector, voz de Silverio o versión sin voz), 4 de ellos también en TikTok, 6 posts de feed y 2 stories. Todo en español de México. Posts y reels intercalados: lun post · mar reel · mié story · jue post · sáb reel. Diciembre ya tiene 18 programadas (1–18 dic): del 19 al 31 dic solo quedan 2 (un reel y un post, intercalados).
 Cada post lleva RAMA (Miedo, Empatía, Educación, Entretenimiento) y ETAPA del embudo (TOFU, MOFU, BOFU).
 Mezcla fase 1: 3 TOFU + 1 MOFU en el feed, 1 BOFU en stories por semana.
 
@@ -35,8 +35,8 @@ JUE 17  8:00  CARRUSEL 6  MIEDO            TOFU  Si faltas una semana, ¿qué pa
 VIE 18 13:00  STORY       MIEDO            BOFU  Tú ves todo, tu equipo solo lo suyo (sticker de link a la demo)
 
 ## Semana 5 · 19 – 25 dic (arranca la Fase 2 · Autoridad: 30% TOFU, 50% MOFU, 20% BOFU)
-Presupuesto de diciembre: 18 de 20 ya programadas (1–18 dic, contando la del 3 dic que falló). Quedan 2: un reel y un post, sin stories. El último del feed es un post (jue 17), así que sigue reel.
-MAR 22 19:00  REEL        MIEDO      MOFU  Reel 03 «Inventario a ojo» (YA HECHO y aprobado; versión sin voz, música en Metricool)  CTA POS
+Presupuesto de diciembre: 18 programadas del 1 al 18 dic en Instagram; la del 3 dic falló y no cuenta, así que se publican como máximo 17. Quedan 3: el reel 03 en Instagram, el mismo reel en TikTok y un post. Sin stories. Antes de programar, confirmar con getScheduledPosts que nada más quedó en diciembre. El último del feed es un post (jue 17), así que sigue reel.
+MAR 22 19:00  REEL + TIKTOK  MIEDO    MOFU  Reel 03 «Inventario a ojo» (YA HECHO y aprobado; versión sin voz, música en Metricool y autoAddMusic en TikTok)  CTA POS · gancho E1
               Archivos: semana5-2026-12/mar22_reel_inventario/ (reel03_inventario_sin_voz.mp4, portada_r03.jpg, caption.txt). Solo programar.
 JUE 24  8:00  POST        EDUCACIÓN  MOFU  Inventario de fin de año en 3 pasos (carrusel 6)                                   CTA ERP
 
@@ -45,4 +45,9 @@ Sin publicaciones nuevas: diciembre ya llegó a 20. La siguiente pieza del feed 
 
 ## Enero 2027 (Fase 2 · Autoridad hasta el 18 ene; Fase 3 · Conversión desde el 19)
 20 publicaciones: 8 reels, 8 posts de feed y 4 stories. Semana tipo: sáb 9:00 reel · lun 8:00 post · mar 19:00 reel · mié 13:00 story · jue 8:00 post (sin dos reels ni dos posts seguidos en el feed). Los reels se planean con guion completo en español y se producen con la skill reels-flat-vector-pazos; voz de Silverio cuando se pueda generar.
+Calendario base de enero (20 = 8 reels IG + 4 TikTok + 6 posts + 2 stories):
+SÁB 2 reel · LUN 4 post · MAR 5 reel + TikTok · MIÉ 6 story · JUE 7 post
+SÁB 9 reel · LUN 11 post · MAR 12 reel + TikTok
+SÁB 16 reel · LUN 18 post · MAR 19 reel + TikTok · MIÉ 20 story · JUE 21 post
+SÁB 23 reel · LUN 25 post · MAR 26 reel + TikTok
 Prueba de ganchos en enero (ver ganchos.md): primera ronda, un reel por gancho en este orden: sáb 2 H1 · mar 5 H2 · sáb 9 H3 · mar 12 H4 · sáb 16 H5 (si el contador ya revisó la lista; si no, H1b). Segunda ronda con lo que digan los datos al 7 días: mar 19 y sáb 23 repiten los dos ganchos con mejor % que pasa de 3 s; mar 26 prueba una variante del mejor. Las portadas de los posts rotan P1, P2, P3 y P6 (P4 quedó muy abajo en la línea base; se vuelve a probar solo una vez).

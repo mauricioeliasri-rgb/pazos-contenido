@@ -17,9 +17,10 @@ Perfil de voz para las skills de Instagram. Los campos marcados como
 
 ## Formatos
 
-- **Volumen: 20 publicaciones al mes, en total** (límite del plan gratis de Metricool). Cuenta todo lo que se programa en Metricool en el mes calendario: reels, posts de feed y stories, incluidas las que fallen. Nunca se pasa de 20. Reparto base de un mes: **8 reels, 8 posts de feed y 4 stories** (unas 2 + 2 + 1 por semana). En meses de 5 semanas o cuando ya hay programado, se recorta primero una story y luego un post de feed, nunca un reel.
-- **Reels: sí, estilo B-roll con voz en off** (ver "Estratega y creador de reels"). Nadie sale a cámara.
-- **Intercalado:** en el feed nunca van dos reels seguidos ni dos posts seguidos: post, reel, post, reel. Semana tipo: lun 8:00 post · mar 19:00 reel · mié 13:00 story · jue 8:00 post · sáb 9:00 reel (y el lunes siguiente vuelve a empezar con post). Las stories no cuentan para el orden.
+- **Volumen: 20 publicaciones al mes, en total, entre todas las redes** (límite del plan gratis de Metricool para la marca). Cada red cuenta aparte: un reel en Instagram y en TikTok son 2. Solo cuenta lo que de verdad se publica en el mes calendario (lo que falla no cuenta) y lo que pase de 20 no se publica, así que nunca se programan más de 20. Reparto base de un mes: **8 reels en Instagram, 4 de ellos también en TikTok, 6 posts de feed y 2 stories** (8 + 4 + 6 + 2 = 20). En meses de 5 semanas o cuando ya hay programado, se recorta primero una story, luego un post de feed y luego un reel de TikTok; nunca un reel de Instagram.
+- **Reels: sí, animados en flat vector con voz en off o con texto en pantalla** (ver "Estratega y creador de reels"). Nadie sale a cámara.
+- **TikTok:** el mismo reel de Instagram, sin cambios, el mismo día y a la misma hora. Por defecto va a TikTok el reel del martes 19:00 de cada semana. Mismo caption, declarado como contenido hecho con IA cuando lleva voz de ElevenLabs.
+- **Intercalado:** en el feed nunca van dos posts seguidos; con 8 reels y 6 posts, dos veces al mes van dos reels seguidos. Semanas 1 y 3: sáb 9:00 reel · lun 8:00 post · mar 19:00 reel (+ TikTok) · mié 13:00 story · jue 8:00 post. Semanas 2 y 4: sáb 9:00 reel · lun 8:00 post · mar 19:00 reel (+ TikTok). Las stories no cuentan para el orden.
 - **No todo es carrusel.** Cada semana se mezclan carruseles e imágenes únicas
   (por ejemplo, 2 o 3 carruseles y 1 o 2 imágenes únicas). La imagen única se usa
   cuando la idea cabe en una sola pieza: una frase de empatía, un dato, un chiste
