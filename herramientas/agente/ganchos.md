@@ -1,0 +1,83 @@
+# Pruebas de ganchos · @paz.os_mx
+
+Cada reel y cada post prueba un gancho. Cada domingo el agente de marketing mide en Metricool lo que ya cumplió 7 días, anota los resultados aquí y usa la clasificación para elegir los ganchos de la semana siguiente. Este archivo es la fuente de verdad: se actualiza en cada corrida y se sube al repo.
+
+Origen de los ganchos: reporte «Reporte de ganchos: 6 reels virales y 5 ganchos para PazOS» (https://claude.ai/artifact/8YaBRLWeeKSsjvcaVEBJEQ, 10 dic 2026).
+
+## 1. Biblioteca de ganchos
+
+| ID | Estructura | Gancho base (0–3 s) | Texto en pantalla | Estado |
+| --- | --- | --- | --- | --- |
+| E1 | Historia en escenas (escena reconocible + giro) | «Diciembre. Tu mejor mes.» | Diciembre. Tu mejor mes. | En prueba (reel 03, mar 22 dic) |
+| H1 | Consecuencia de un error común | «Si cuentas la caja tres veces, el faltante no está en la caja.» | El faltante no está en la caja | Sin probar |
+| H2 | Autoprueba en el segundo uno | «Contesta sin abrir tu libreta: ¿cuánto vendiste ayer?» | ¿Cuánto vendiste ayer? Sin ver | Sin probar |
+| H3 | Objeto de diario con verdad incómoda | «Tu banco te avisa cada peso que sale. Tu negocio, no.» | Tu banco te avisa. Tu negocio, no. | Sin probar |
+| H4 | Acertijo con números | «Vendiste doce mil pesos esta semana y te quedan mil quinientos. ¿Dónde está el resto?» | Vendiste $12,000. ¿Dónde está el resto? | Sin probar |
+| H5 | Lista tapada que se destapa | «Roba esta lista antes del 31: lo que tu contador te va a pedir en enero.» | Lo que tu contador te pedirá en enero | Sin probar (revisar con contador antes) |
+
+Estructuras de portada ya usadas en posts del feed (línea base):
+- **P1 Escena de dolor con número:** «Son las 10 de la noche… y el corte no cuadra. Faltan $350.»
+- **P2 Número que te habla:** «Tu negocio te habla con 3 números.»
+- **P3 Cuenta regresiva:** «Diciembre empieza en 7 días…»
+- **P4 Identidad y humor:** «Todos tenemos un perfil a la hora de cerrar la caja.»
+- **P5 Empatía:** «Hay días en que todo llega junto…»
+- **P6 Comparativa:** «Libreta, Excel o sistema.»
+
+Un gancho nuevo entra con el siguiente ID libre (H6, H7…; P7…) y su estructura. Una variante de un gancho ganador conserva la estructura y lleva sufijo (H1b, H1c).
+
+## 2. Cómo se prueba
+
+- **Un gancho por pieza.** En la hoja del plan, la columna «Gancho» empieza con el ID («H2 · ¿Cuánto vendiste ayer?»). El guion lo repite.
+- **Rotación.** Cada gancho se usa al menos 2 veces antes de dar veredicto, con temas distintos y en horarios equivalentes (los reels van mar 19:00 o sáb 9:00). Nunca el mismo gancho dos reels seguidos.
+- **Explorar y explotar.** De los 8 reels del mes: al menos 2 para ganchos sin probar o variantes nuevas, y el resto para ganadores y ganchos en prueba. Cuando hay ganador, se hacen 2 variantes nuevas de su estructura para el mes siguiente.
+- **Todo lo demás igual.** Mismo estilo de reel (flat vector, skill reels-flat-vector-pazos), duración de 25 a 35 s y CTA de palabra clave, para que la diferencia la explique el gancho.
+
+## 3. Qué se mide (Metricool, a los 7 días de publicado)
+
+`getAnalyticsDataByMetrics`, brandId 8097261, rango = fecha de publicación a fecha + 7 días.
+
+**Reels** (conector reels):
+- Gancho: **IGRE28** % de vistas que pasaron de 3 s (más alto, mejor) y **IGRE30** % que lo saltó en los primeros 3 s (más bajo, mejor). Son las métricas principales del gancho.
+- Alcance: **IGRE23** vistas, **IGRE11** cuentas alcanzadas.
+- Retención: **IGRE27** % promedio visto, **IGRE24** tiempo promedio.
+- Intención: **IGRE21** compartidos, **IGRE12** guardados, **IGRE07** comentarios, **IGRE29** reposts.
+- Para identificar el reel: **IGRE02** fecha y hora, **IGRE06** URL, **IGRE03** texto.
+
+**Posts del feed** (conector posts): **IGPO28** vistas, **IGPO14** alcance, **IGPO15** guardados, **IGPO27** compartidos, **IGPO08** comentarios, **IGPO29** seguidores ganados, **IGPO13** likes; **IGPO02** fecha, **IGPO06** URL, **IGPO03** texto.
+
+**Cálculos:**
+- **Múltiplo de vistas** = vistas ÷ mediana de vistas de las últimas 8 piezas del mismo formato (reels contra reels, posts contra posts).
+- **Intención por mil** = (compartidos + guardados + comentarios) ÷ vistas × 1,000.
+- **Comentarios con palabra clave y DMs:** Metricool no los separa; se anotan si Mauricio los reporta, o se dejan en blanco.
+
+## 4. Veredicto
+
+Después de 2 usos (máximo 3):
+- **Ganador:** % que pasa de 3 s al menos 5 puntos arriba del promedio de los reels de la cuenta **y** múltiplo de vistas de 1.3 o más en promedio. Recibe más espacios y variantes.
+- **Descartado:** % que pasa de 3 s 5 puntos o más abajo del promedio **y** múltiplo menor a 0.8 en sus dos usos. Sale de la rotación.
+- **Sigue en prueba:** todo lo demás; un tercer uso decide.
+- Con menos de 4 reels medidos en la cuenta no hay promedio confiable: se anota todo y no se da veredicto.
+
+**Salud de la cuenta primero.** Si la mediana de alcance de las últimas 5 publicaciones cae por debajo del 30% de la mediana de las 10 anteriores, la cuenta está limitada: se registran los datos pero esa semana no hay veredictos, y se avisa a Mauricio en el reporte.
+
+## 5. Bitácora de resultados
+
+Más reciente arriba. Una fila por pieza medida a los 7 días.
+
+| Publicada | Pieza | Formato | Gancho | Vistas | Alcance | Pasa 3 s | Salta 3 s | Retención | Compartidos | Guardados | Comentarios | Seguidores | Múltiplo | Nota |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | [Libreta, Excel o sistema](https://www.instagram.com/p/DgsLKEhDUqo/) | Carrusel | P6 | 5 | 2 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada (aviso de Instagram del 7 dic) |
+| 2026-12-07 | [La semana de un dueño en diciembre](https://www.instagram.com/p/DgpmiI_Clyb/) | Carrusel | P5 | 12 | 4 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada |
+| 2026-12-05 | [Bingo del dueño](https://www.instagram.com/p/Dgkj8JBiIFr/) | Imagen | P4 | 22 | 3 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada |
+| 2026-12-01 | [Cierra el año en orden](https://www.instagram.com/p/DgaJ9v-iLry/) | Carrusel | P3 | 237 | 193 | – | – | – | 1 | 0 | 0 | 0 | 0.63 | |
+| 2026-11-30 | [Sabemos lo que es administrar los gastos](https://www.instagram.com/p/DgXlEUbiO19/) | Imagen | P5 | 323 | 258 | – | – | – | 1 | 0 | 0 | 1 | 0.86 | |
+| 2026-11-28 | [¿Qué tipo de dueño eres?](https://www.instagram.com/p/DgSic3uCoEP/) | Carrusel | P4 | 20 | 6 | – | – | – | – | 0 | 0 | 0 | 0.05 | |
+| 2026-11-24 | [Diciembre empieza en 7 días](https://www.instagram.com/p/DgIIXHoiKuG/) | Carrusel | P3 | 436 | 347 | – | – | – | 1 | 1 | 0 | 0 | 1.16 | |
+| 2026-11-23 | [El corte no cuadra](https://www.instagram.com/p/DgFjlApiFHb/) | Carrusel | P1 | 433 | 313 | – | – | – | 1 | 0 | 0 | 0 | 1.15 | |
+| 2026-11-21 | [Tu negocio te habla con 3 números](https://www.instagram.com/p/DgAhI0viBTI/) | Carrusel | P2 | 430 | 314 | – | – | – | 1 | 0 | 0 | 0 | 1.14 | |
+
+Línea base (posts del 21 nov al 1 dic, antes de la limitación): mediana de 377 vistas (el múltiplo de esas filas se calcula contra ese número). Las portadas con escena de dolor o número concreto (P1, P2 y P3 del 24 nov) quedaron 14–16% arriba; la de identidad y humor (P4) quedó en 20 vistas. Datos tomados el 10 dic 2026; las filas con menos de 7 días se vuelven a medir el domingo.
+
+## 6. Clasificación actual
+
+Sin reels medidos todavía. Primer dato: E1 (reel 03) se mide el domingo 3 ene 2027.

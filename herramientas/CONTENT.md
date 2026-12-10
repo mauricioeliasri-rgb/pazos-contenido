@@ -6,6 +6,8 @@ Roles:
 - **Agente de marketing:** dueño del plan (hoja de Sheets + guion). Sigue `agente/voice.md`: estrategia de 3 fases, 4 ramas (Miedo, Empatía, Educación, Entretenimiento) y embudo (TOFU, MOFU, BOFU).
 - **Diseñador de contenido:** crea las piezas con el kit de marca y las programa.
 
+Investigación en Instagram (ver reels de otras cuentas): solo con el navegador integrado, a ritmo humano (máximo 10 reels por sesión), sin llamar APIs internas y, de preferencia, con una cuenta personal de Mauricio y no con @paz.os_mx.
+
 Reglas que nunca cambian: **todo en español de México** (guiones, texto en pantalla, voz, captions y textos alternativos), aunque las instrucciones lleguen en inglés; máximo 20 publicaciones al mes en Metricool (todo cuenta: reels, posts y stories); cada semana lleva reels y posts intercalados; reels animados en flat vector con escenarios (skill `reels-flat-vector-pazos`, copia en `herramientas/reels/SKILL_reels_flat_vector.md`), sin nadie a cámara; nunca inventar resultados, clientes ni testimonios; solo funciones reales de PazOS; datos con fuente verificable; tono de aliado, de tú; sin rayas largas (—) en los textos que se publican.
 
 ---
@@ -28,6 +30,14 @@ Lee completos antes de empezar:
 - El kit de marca: artifact `https://claude.ai/artifact/D6czfqZZJiAZFRmeJB6KdP` (slug `61f690a6-f5bb-4e8a-8a2a-840f8219db0e`), `project/README.md`, en especial "Portadas: solo azules" y "Composición tech", y el grupo de assets "Ejemplos".
 - Si la sesión tiene el proyecto "DEVACTA COMPANY", el doc `claude/pazos-voice.md` es la copia vigente de voice.md: si difiere, gana el doc del proyecto.
 
+## 0.5 Medir y evaluar los ganchos (agente de marketing)
+
+Antes de planear, lee `herramientas/agente/ganchos.md` entero y síguelo:
+1. Con `getAnalyticsDataByMetrics` (brandId 8097261) mide en Metricool cada reel y post que ya cumplió 7 días de publicado y no tiene fila en la bitácora (o la tiene sin datos de 7 días). Usa las métricas de la sección 3 (reels: IGRE02, IGRE06, IGRE03, IGRE23, IGRE11, IGRE28, IGRE30, IGRE27, IGRE24, IGRE21, IGRE12, IGRE07, IGRE29; posts: IGPO02, IGPO06, IGPO03, IGPO28, IGPO14, IGPO15, IGPO27, IGPO08, IGPO29, IGPO13). Relaciona cada pieza con su gancho por fecha, hora y texto, usando la hoja del plan.
+2. Revisa primero la salud de la cuenta (sección 4). Si está limitada, registra los datos, no des veredictos y avísalo en el reporte.
+3. Agrega las filas a la bitácora (más reciente arriba), calcula múltiplo e intención por mil, actualiza el estado de cada gancho en la biblioteca y reescribe la sección 6 «Clasificación actual» (ganchos ordenados por % que pasa de 3 s y múltiplo de vistas, con número de usos y veredicto).
+4. Copia el archivo a `~/.claude/instagram/ganchos.md` y súbelo al repo con lo demás.
+
 ## 1. Plan de la semana objetivo (agente de marketing)
 
 Lee primero `herramientas/agente/plan.md`: si ahí la semana ya está decidida (por ejemplo, un reel ya producido y listo en el repo), respétalo y no lo vuelvas a hacer.
@@ -40,6 +50,7 @@ Hoja del plan: `https://claude.ai/artifact/8AtS9naVAhAYHD1mEKqhsB` (slug `3a115c
   - **Presupuesto del mes primero:** con `getScheduledPosts` cuenta todo lo programado o publicado en cada mes calendario que toque la semana objetivo. El mes nunca pasa de 20. Reparto base mensual: 8 reels, 8 posts de feed y 4 stories (unas 2 + 2 + 1 por semana). Si no alcanza, recorta primero stories, luego posts de feed, al final reels.
   - **Intercala posts y reels:** nunca dos reels ni dos posts seguidos en el feed, contando lo último publicado de la semana anterior. Semana tipo: lun 8:00 post · mar 19:00 reel · mié 13:00 story · jue 8:00 post · sáb 9:00 reel. Si el presupuesto obliga a quitar algo, quita en pares (un post y un reel) o la story, para no romper el intercalado.
   - Las 4 ramas, una por post.
+  - **Un gancho por pieza, según `ganchos.md`:** cada reel y cada post lleva un ID de gancho (H1, H2… para reels; P1, P2… para portadas de posts) al inicio de la columna «Gancho» de la hoja. Respeta la rotación: nadie repite gancho en dos reels seguidos, cada gancho se usa 2 veces antes del veredicto, al menos 2 de los 8 reels del mes prueban ganchos nuevos o variantes, y los ganadores reciben más espacios. El gancho se escribe con la estructura de la biblioteca, adaptado al tema de la semana.
   - Mezcla del embudo según la fase de la fecha (voice.md): Fase 1 hasta 18 dic: 3 TOFU + 1 MOFU en feed y 1 BOFU en stories; Fase 2 (19 dic – 18 ene): 30/50/20; Fase 3 (19 ene – 18 feb): 20/30/50.
   - Posts de feed: carruseles de 5–7 slides o imágenes únicas. Reels: guion completo en español con la estructura de la skill de reels (gancho, problema en 2 o 3 escenas, giro, solución, resultado, cierre), una escena por frase, qué se ve en cada escena, texto para la voz (ElevenLabs, siglas como se pronuncian: «pos», «e erre pe»; números con letra), texto en pantalla, caption y portada (ver voice.md, "Estratega y creador de reels").
   - Palabra clave CTA (Negocio, Administración, ERP, POS) según la fase.
@@ -89,5 +100,5 @@ Marca "paz.o.s", `blogId` 8097261, zona `America/Mexico_City`.
 ## 5. Cierre
 
 - Hoja: Estado "Listo" en las filas programadas.
-- Reporte al usuario (SendUserMessage + SendUserFile con `revision.png`): tabla día · hora · pieza · rama · embudo · automática o manual; qué stories necesitan el sticker y cuál; cualquier cosa que no se pudo hacer y por qué.
+- Reporte al usuario (SendUserMessage + SendUserFile con `revision.png`): **primero los ganchos**: lo que se midió esta semana (pieza, gancho, vistas, % que pasa de 3 s, múltiplo), la clasificación actual, qué ganchos se usan la semana que viene y por qué, y si la cuenta está limitada; luego la tabla día · hora · pieza · gancho · rama · embudo · automática o manual; qué stories necesitan el sticker y cuál; cualquier cosa que no se pudo hacer y por qué.
 - Si un paso falla (GitHub, Metricool, la hoja), no reintentes a ciegas más de una vez: termina lo demás y repórtalo.
