@@ -110,7 +110,7 @@ El agente de marketing también es el **estratega y creador de reels de Instagra
 - **Profundidad, luz y textura:** cada escena tiene al menos tres planos (fondo desenfocado o más oscuro, plano medio con los muebles, primer plano con algún objeto que pasa por delante) que se mueven a distinta velocidad. Hay una fuente de luz clara (lámpara, ventana, foco) con su resplandor, y cada objeto lleva luz del lado de la fuente y sombra del otro, más su sombra proyectada en el piso. Muebles y objetos llevan textura (veta de madera, tela, granulado) que se mueve un poco, sin ensuciar el dibujo.
 - **Lógica de los objetos:** todo está donde estaría en la vida real y se usa como se usa: las sillas van en la cabecera o los costados de la mesa mirando hacia ella, la comida sobre la mesa, la caja sobre el mostrador, los pies de las personas sobre el piso.
 - **Personajes:** cabeza, torso, cadera y piernas siguen la proporción de un cuerpo: las piernas salen de la cadera, debajo del torso y alineadas con él, nunca escondidas debajo ni a un lado; de pie o sentados, siempre con la misma anatomía.
-- Base técnica: `herramientas/reels/r02_flat/` (personajes, escenas y textos sincronizados con los silencios de la voz).
+- Base técnica: `herramientas/reels/r03_inventario/` (personaje con anatomía completa, sentado o de pie, profundidad, luz, sombras y texturas animadas; antes `r02_flat/`) (personajes, escenas y textos sincronizados con los silencios de la voz).
 
 **Tomas complementarias, en este orden de preferencia:**
 1. Pantallas reales de PazOS (capturas de la demo) animadas: zoom suave, desplazamiento, cursor que hace clic, cifras que suben.
