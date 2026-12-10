@@ -1,7 +1,7 @@
 # Plan PazOS · Fase 1 Reconocimiento "Te entendemos"
 
 Calendario en Sheets: https://claude.ai/artifact/8AtS9naVAhAYHD1mEKqhsB
-Desde el 9 dic 2026: 20 publicaciones al mes en total (plan gratis de Metricool): 8 reels B-roll con voz de ElevenLabs, 8 posts de feed y 4 stories. Posts y reels intercalados: lun post · mar reel · mié story · jue post · sáb reel. Diciembre ya tiene 18 programadas (1–18 dic): del 19 al 31 dic solo quedan 2 (un reel y un post, intercalados).
+Desde el 9 dic 2026: 20 publicaciones al mes en total (plan gratis de Metricool): 8 reels animados en flat vector con escenarios (voz de Silverio en ElevenLabs, o versión sin voz con texto en pantalla), 8 posts de feed y 4 stories. Todo en español de México. Posts y reels intercalados: lun post · mar reel · mié story · jue post · sáb reel. Diciembre ya tiene 18 programadas (1–18 dic): del 19 al 31 dic solo quedan 2 (un reel y un post, intercalados).
 Cada post lleva RAMA (Miedo, Empatía, Educación, Entretenimiento) y ETAPA del embudo (TOFU, MOFU, BOFU).
 Mezcla fase 1: 3 TOFU + 1 MOFU en el feed, 1 BOFU en stories por semana.
 
@@ -34,4 +34,14 @@ MIÉ 16 13:00  STORY       EDUCACIÓN        MOFU  ¿Qué va primero en tu corte
 JUE 17  8:00  CARRUSEL 6  MIEDO            TOFU  Si faltas una semana, ¿qué pasa?                     CTA guardar + NEGOCIO
 VIE 18 13:00  STORY       MIEDO            BOFU  Tú ves todo, tu equipo solo lo suyo (sticker de link a la demo)
 
-## Siguiente: Semana 5 · 19 – 25 dic arranca la Fase 2 · Autoridad (30% TOFU, 50% MOFU, 20% BOFU; más educación; palabra clave en todos los carruseles).
+## Semana 5 · 19 – 25 dic (arranca la Fase 2 · Autoridad: 30% TOFU, 50% MOFU, 20% BOFU)
+Presupuesto de diciembre: 18 de 20 ya programadas (1–18 dic, contando la del 3 dic que falló). Quedan 2: un reel y un post, sin stories. El último del feed es un post (jue 17), así que sigue reel.
+MAR 22 19:00  REEL        MIEDO      MOFU  Reel 03 «Inventario a ojo» (YA HECHO y aprobado; versión sin voz, música en Metricool)  CTA POS
+              Archivos: semana5-2026-12/mar22_reel_inventario/ (reel03_inventario_sin_voz.mp4, portada_r03.jpg, caption.txt). Solo programar.
+JUE 24  8:00  POST        EDUCACIÓN  MOFU  Inventario de fin de año en 3 pasos (carrusel 6)                                   CTA ERP
+
+## Semana 6 · 26 dic – 1 ene
+Sin publicaciones nuevas: diciembre ya llegó a 20. La siguiente pieza del feed es un reel (el último fue el post del jue 24).
+
+## Enero 2027 (Fase 2 · Autoridad hasta el 18 ene; Fase 3 · Conversión desde el 19)
+20 publicaciones: 8 reels, 8 posts de feed y 4 stories. Semana tipo: sáb 9:00 reel · lun 8:00 post · mar 19:00 reel · mié 13:00 story · jue 8:00 post (sin dos reels ni dos posts seguidos en el feed). Los reels se planean con guion completo en español y se producen con la skill reels-flat-vector-pazos; voz de Silverio cuando se pueda generar.
