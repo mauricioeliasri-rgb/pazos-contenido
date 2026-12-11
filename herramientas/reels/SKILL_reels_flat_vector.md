@@ -29,7 +29,8 @@ En TOFU, PazOS aparece solo en la solución y el cierre. Nunca inventes resultad
 - 1080×1920, 30 fps, H.264, de 15 a 35 s (ideal 25–30).
 - Una escena por frase; cambia cada 2 a 4 s. Ninguna escena queda quieta.
 - Zona segura: nada importante en los 250 px de arriba, los 380 px de abajo ni los 140 px de la derecha.
-- Sin voz: cada frase dura (palabras ÷ 3) + 0.8 s como mínimo. Con voz: los cortes siguen los silencios del audio (`ffmpeg -af silencedetect=n=-40dB:d=0.25`).
+- Todo reel lleva voz (ElevenLabs, Silverio). Los cortes de escena y los textos siguen los silencios del audio (`ffmpeg -af silencedetect=n=-38dB:d=0.18`). Si la animación se diseñó para otra duración, se escala el tiempo de cada escena para que quepa en su frase.
+- El guion trae, por frase, la indicación de voz y entrega: peso emocional, ritmo, pausas y palabras acentuadas. Las consecuencias van firmes y sobrias, más lentas, con pausa antes de la palabra clave y tono que cae al final; las pausas se escriben con la puntuación del texto para ElevenLabs.
 - La música no se quema en el video; se agrega en Metricool.
 
 ## 3. Criterios de diseño

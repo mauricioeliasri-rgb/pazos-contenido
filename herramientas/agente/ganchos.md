@@ -23,6 +23,8 @@ Estructuras de portada ya usadas en posts del feed (línea base):
 - **P5 Empatía:** «Hay días en que todo llega junto…»
 - **P6 Comparativa:** «Libreta, Excel o sistema.»
 
+Indicaciones de voz y entrega por gancho (detalle en el reporte de ganchos): **H1** firme y sobria, pausa larga antes de «el faltante», acento en «tres» y «no está», tono que cae. **H2** imperativo cercano en «Contesta», «ayer» sostenido, 3 s de silencio en la edición, consecuencia lenta y grave. **H3** contraste: primera mitad neutra, «Tu negocio, no» lento y bajo, «no» seco. **H4** contador que repasa cuentas: cifras limpias, pausa larga y pregunta lenta sin subir al final. **H5** urgente y cómplice, el más rápido, respiro antes de cada renglón, consecuencia lenta («enero se va»).
+
 Un gancho nuevo entra con el siguiente ID libre (H6, H7…; P7…) y su estructura. Una variante de un gancho ganador conserva la estructura y lleva sufijo (H1b, H1c).
 
 ## 2. Cómo se prueba

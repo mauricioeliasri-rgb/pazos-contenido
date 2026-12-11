@@ -1,7 +1,7 @@
 # Plan PazOS · Fase 1 Reconocimiento "Te entendemos"
 
 Calendario en Sheets: https://claude.ai/artifact/8AtS9naVAhAYHD1mEKqhsB
-Desde el 10 dic 2026: 20 publicaciones al mes en total entre todas las redes (plan gratis de Metricool; cada red cuenta aparte y solo cuenta lo publicado): 8 reels en Instagram (animados en flat vector, voz de Silverio o versión sin voz), 4 de ellos también en TikTok, 6 posts de feed y 2 stories. Todo en español de México. Posts y reels intercalados: lun post · mar reel · mié story · jue post · sáb reel. Diciembre ya tiene 18 programadas (1–18 dic): del 19 al 31 dic solo quedan 2 (un reel y un post, intercalados).
+Desde el 10 dic 2026: 20 publicaciones al mes en total entre todas las redes (plan gratis de Metricool; cada red cuenta aparte y solo cuenta lo publicado): 8 reels en Instagram (animados en flat vector, siempre con voz de Silverio), 4 de ellos también en TikTok, 6 posts de feed y 2 stories. Todo en español de México. Posts y reels intercalados: lun post · mar reel · mié story · jue post · sáb reel. Diciembre ya tiene 18 programadas (1–18 dic): del 19 al 31 dic solo quedan 2 (un reel y un post, intercalados).
 Cada post lleva RAMA (Miedo, Empatía, Educación, Entretenimiento) y ETAPA del embudo (TOFU, MOFU, BOFU).
 Mezcla fase 1: 3 TOFU + 1 MOFU en el feed, 1 BOFU en stories por semana.
 
@@ -43,7 +43,7 @@ MAR 22 19:00  REEL (solo Instagram)  EDUCACIÓN  MOFU  Reel nuevo con voz de Sil
 Sin publicaciones nuevas: diciembre ya llegó a 20. La siguiente pieza del feed es un reel (el último fue el post del jue 24).
 
 ## Enero 2027 (Fase 2 · Autoridad hasta el 18 ene; Fase 3 · Conversión desde el 19)
-20 publicaciones: 8 reels, 8 posts de feed y 4 stories. Semana tipo: sáb 9:00 reel · lun 8:00 post · mar 19:00 reel · mié 13:00 story · jue 8:00 post (sin dos reels ni dos posts seguidos en el feed). Los reels se planean con guion completo en español y se producen con la skill reels-flat-vector-pazos; voz de Silverio cuando se pueda generar.
+20 publicaciones: 8 reels, 8 posts de feed y 4 stories. Semana tipo: sáb 9:00 reel · lun 8:00 post · mar 19:00 reel · mié 13:00 story · jue 8:00 post (sin dos reels ni dos posts seguidos en el feed). Los reels se planean con guion completo en español y se producen con la skill reels-flat-vector-pazos; siempre con voz de Silverio (sin voz no se publican: quedan como borrador).
 Calendario base de enero (20 = 8 reels IG + 4 TikTok + 6 posts + 2 stories):
 SÁB 2 reel · LUN 4 post · MAR 5 reel + TikTok · MIÉ 6 story · JUE 7 post
 SÁB 9 reel · LUN 11 post · MAR 12 reel + TikTok
