@@ -332,25 +332,28 @@ $('v9').innerHTML=`<g id="spk9" fill="#38bdf8" opacity=".8"><path d="M200 700 l1
 (()=>{const g=$('bulbs1');let s='';for(let i=0;i<16;i++){const x=-20+i*75,tt=(x+20)/1120,y=600*(1-tt)*(1-tt)+2*(1-tt)*tt*720+600*tt*tt;s+=`<line x1="${x}" y1="${y}" x2="${x}" y2="${y+16}" stroke="#0b1b3a" stroke-width="3"/><circle cx="${x}" cy="${y+26}" r="10" fill="#fff4d6"/><circle id="bl${i}" cx="${x}" cy="${y+26}" r="40" fill="url(#gWarm)" style="mix-blend-mode:screen"/>`}g.innerHTML=s})();
 
 /* ---------- tiempos ---------- */
-const SC=[['S1',0],['S2',2.70],['S3',5.80],['S4',7.90],['S5',10.50],['S6',13.10],['S7',17.10],['S8',21.10],['S9',23.90]];
-window.DUR=27.0;
+const SC=[['S1',0],['S2',2.40],['S3',4.90],['S4',6.35],['S5',8.45],['S6',10.10],['S7',13.50],['S8',15.70],['S9',18.15]];
+window.DUR=22.0;
+// la animación de cada escena se diseñó para la versión sin voz; se escala para caber en el tiempo de la voz
+const ORIG={S1:2.7,S2:3.1,S3:2.1,S4:2.6,S5:2.6,S6:4.0,S7:4.0,S8:2.8,S9:3.1};
+const F={};SC.forEach(([id,a],i)=>{const b=i+1<SC.length?SC[i+1][1]:window.DUR;F[id]=ORIG[id]/(b-a)});
 const CAP=[
- [0.05,2.65,'Diciembre. Tu mejor mes.',['mejor','mes.'],'light'],
- [2.75,5.75,'Entra un cliente: «¿Tienes del grande?»',['«¿Tienes','del','grande?»'],'light'],
- [5.85,7.85,'«Claro, deja veo.»',['veo.»'],'dark'],
- [7.95,10.45,'En tu cabeza quedaban seis.',['seis.'],'dark'],
- [10.55,13.05,'Se fue a comprar enfrente.',['enfrente.'],'light'],
- [13.15,17.05,'El inventario a ojo falla justo cuando más vendes.',['a','ojo'],'dark',1],
- [17.15,21.05,'Imagina que te avisa antes de que se acabe.',['te','avisa'],'light',1],
- [21.15,23.85,'Pides a tiempo. Vendes completo.',['completo.'],'light'],
+ [0.00,2.35,'Diciembre. Tu mejor mes.',['mejor','mes.'],'light',0,2.05],
+ [2.45,4.85,'Entra un cliente: «¿Tienes del grande?»',['«¿Tienes','del','grande?»'],'light',0,4.58],
+ [4.95,6.30,'«Claro, deja veo.»',['veo.»'],'dark',0,6.01],
+ [6.40,8.40,'En tu cabeza quedaban seis.',['seis.'],'dark',0,8.19],
+ [8.50,10.05,'Se fue a comprar enfrente.',['enfrente.'],'light',0,9.74],
+ [10.15,13.45,'El inventario a ojo falla justo cuando más vendes.',['a','ojo'],'dark',1,13.31],
+ [13.55,15.65,'Imagina que te avisa antes de que se acabe.',['te','avisa'],'light',1,15.48],
+ [15.75,18.10,'Pides a tiempo. Vendes completo.',['completo.'],'light',0,17.99],
 ];
 let lastCap=-1;
 function caption(T){
   const i=CAP.findIndex(c=>T>=c[0]&&T<c[1]);const el=$('cap');
   if(i<0){el.innerHTML='';lastCap=-1;return}
-  const [a,b,txt,keys,th,hl]=CAP[i];
+  const [a,b,txt,keys,th,hl,se]=CAP[i];
   if(i!==lastCap){el.className=th;el.innerHTML=txt.split(' ').map(w=>keys.includes(w)?`<b${hl?' class="hl"':''}>${w}</b>`:`<span>${w}</span>`).join(' ');lastCap=i}
-  const ws=[...el.children],span=Math.max(.5,(b-a)*.42);
+  const ws=[...el.children],span=Math.max(.4,(se||b)-a-.15);
   ws.forEach((w,k)=>{const t0=a+span*k/ws.length,x=p(T,t0,t0+.2);w.style.opacity=x;w.style.transform=`translateY(${(1-ease(x))*20}px)`});
   el.style.opacity=1-p(T,b-.12,b)}
 function cam(sid,z,px,py=0,ox=540,oy=1150){$(sid).querySelectorAll('[data-d]').forEach(g=>{const d=+g.dataset.d,zz=1+(z-1)*d;g.setAttribute('transform',`translate(${ox} ${oy}) scale(${zz}) translate(${-ox+px*d} ${-oy+py*d})`)})}
@@ -359,7 +362,7 @@ function popPill(id,t,a){const el=$(id),k=p(t,a,a+.3);el.style.opacity=k;el.styl
 window.render=function(T){
   let cur='S1',t0=0;SC.forEach(([id,a])=>{if(T>=a){cur=id;t0=a}});
   SC.forEach(([id])=>$(id).style.display=id==cur?'block':'none');
-  const t=T-t0;caption(T);
+  const t=(T-t0)*(F[cur]||1);caption(T);
   // texturas animadas: vetas, tela, cartón y papel tapiz se deslizan suave; brillo que recorre las superficies
   $('woodV').setAttribute('patternTransform',`translate(${Math.sin(T*.7)*3} ${T*9})`);
   $('woodH').setAttribute('patternTransform',`translate(${T*11} ${Math.sin(T*.9)*2})`);
