@@ -8,7 +8,7 @@ Origen de los ganchos: reporte «Reporte de ganchos: 6 reels virales y 5 ganchos
 
 | ID | Estructura | Gancho base (0–3 s) | Texto en pantalla | Estado |
 | --- | --- | --- | --- | --- |
-| E1 | Historia en escenas (escena reconocible + giro) | «Diciembre. Tu mejor mes.» | Diciembre. Tu mejor mes. | En prueba (reel 03, mar 22 dic) |
+| E1 | Historia en escenas (escena reconocible + giro) | «Diciembre. Tu mejor mes.» | Diciembre. Tu mejor mes. | En prueba (reel 03, vie 11 dic 19:00, Instagram + TikTok) |
 | H1 | Consecuencia de un error común | «Si cuentas la caja tres veces, el faltante no está en la caja.» | El faltante no está en la caja | Sin probar |
 | H2 | Autoprueba en el segundo uno | «Contesta sin abrir tu libreta: ¿cuánto vendiste ayer?» | ¿Cuánto vendiste ayer? Sin ver | Sin probar |
 | H3 | Objeto de diario con verdad incómoda | «Tu banco te avisa cada peso que sale. Tu negocio, no.» | Tu banco te avisa. Tu negocio, no. | Sin probar |
@@ -83,4 +83,4 @@ Línea base (posts del 21 nov al 1 dic, antes de la limitación): mediana de 377
 
 ## 6. Clasificación actual
 
-Sin reels medidos todavía. Primer dato: E1 (reel 03) se mide el domingo 3 ene 2027.
+Sin reels medidos todavía. Primer dato: E1 (reel 03, publicado el vie 11 dic) se mide el domingo 20 dic. Se publicó con la cuenta todavía limitada: su dato se anota pero no cuenta para veredicto si la salud de la cuenta sigue baja.
