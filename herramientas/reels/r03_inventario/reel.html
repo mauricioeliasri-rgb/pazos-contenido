@@ -332,20 +332,20 @@ $('v9').innerHTML=`<g id="spk9" fill="#38bdf8" opacity=".8"><path d="M200 700 l1
 (()=>{const g=$('bulbs1');let s='';for(let i=0;i<16;i++){const x=-20+i*75,tt=(x+20)/1120,y=600*(1-tt)*(1-tt)+2*(1-tt)*tt*720+600*tt*tt;s+=`<line x1="${x}" y1="${y}" x2="${x}" y2="${y+16}" stroke="#0b1b3a" stroke-width="3"/><circle cx="${x}" cy="${y+26}" r="10" fill="#fff4d6"/><circle id="bl${i}" cx="${x}" cy="${y+26}" r="40" fill="url(#gWarm)" style="mix-blend-mode:screen"/>`}g.innerHTML=s})();
 
 /* ---------- tiempos ---------- */
-const SC=[['S1',0],['S2',2.40],['S3',4.90],['S4',6.35],['S5',8.45],['S6',10.10],['S7',13.50],['S8',15.70],['S9',18.15]];
-window.DUR=22.0;
+const SC=[['S1',0],['S2',2.55],['S3',4.90],['S4',6.30],['S5',9.00],['S6',11.45],['S7',15.40],['S8',17.55],['S9',19.97]];
+window.DUR=24.0;
 // la animación de cada escena se diseñó para la versión sin voz; se escala para caber en el tiempo de la voz
 const ORIG={S1:2.7,S2:3.1,S3:2.1,S4:2.6,S5:2.6,S6:4.0,S7:4.0,S8:2.8,S9:3.1};
 const F={};SC.forEach(([id,a],i)=>{const b=i+1<SC.length?SC[i+1][1]:window.DUR;F[id]=ORIG[id]/(b-a)});
 const CAP=[
- [0.00,2.35,'Diciembre. Tu mejor mes.',['mejor','mes.'],'light',0,2.05],
- [2.45,4.85,'Entra un cliente: «¿Tienes del grande?»',['«¿Tienes','del','grande?»'],'light',0,4.58],
- [4.95,6.30,'«Claro, deja veo.»',['veo.»'],'dark',0,6.01],
- [6.40,8.40,'En tu cabeza quedaban seis.',['seis.'],'dark',0,8.19],
- [8.50,10.05,'Se fue a comprar enfrente.',['enfrente.'],'light',0,9.74],
- [10.15,13.45,'El inventario a ojo falla justo cuando más vendes.',['a','ojo'],'dark',1,13.31],
- [13.55,15.65,'Imagina que te avisa antes de que se acabe.',['te','avisa'],'light',1,15.48],
- [15.75,18.10,'Pides a tiempo. Vendes completo.',['completo.'],'light',0,17.99],
+ [0.00,2.45,'Diciembre. Tu mejor mes.',['mejor','mes.'],'light',0,2.29],
+ [2.60,4.85,'Entra un cliente: «¿Tienes del grande?»',['«¿Tienes','del','grande?»'],'light',0,4.73],
+ [4.95,6.25,'«Claro, deja veo.»',['veo.»'],'dark',0,6.08],
+ [6.35,8.95,'En tu cabeza quedaban seis.',['seis.'],'dark',0,8.82],
+ [9.05,11.40,'Se fue a comprar enfrente.',['enfrente.'],'light',0,11.24],
+ [11.50,15.35,'El inventario a ojo falla justo cuando más vendes.',['a','ojo'],'dark',1,15.21],
+ [15.45,17.50,'Imagina que te avisa antes de que se acabe.',['te','avisa'],'light',1,17.36],
+ [17.60,19.95,'Pides a tiempo. Vendes completo.',['completo.'],'light',0,19.83],
 ];
 let lastCap=-1;
 function caption(T){

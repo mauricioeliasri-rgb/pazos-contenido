@@ -1,7 +1,7 @@
 import asyncio, subprocess, os, sys
 from playwright.async_api import async_playwright
 FPS=30
-B=[0,2.40,4.90,6.35,8.45,10.10,13.50,15.70,18.15,22.0]
+B=[0,2.55,4.90,6.30,9.00,11.45,15.40,17.55,19.97,24.0]
 only=set(int(x) for x in sys.argv[1:])
 async def main():
     async with async_playwright() as p:
