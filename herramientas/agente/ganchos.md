@@ -69,7 +69,7 @@ Después de 2 usos (máximo 3):
 
 Más reciente arriba. Una fila por pieza medida a los 7 días.
 
-| Publicada | Pieza | Formato (red) | Gancho | Vistas | Alcance | Pasa 3 s | Salta 3 s | Retención | Compartidos | Guardados | Comentarios | Seguidores | Múltiplo | Nota |
+| Publicada | Pieza | Formato (red) | Gancho (y hashtags de tema) | Vistas | Alcance | Pasa 3 s | Salta 3 s | Retención | Compartidos | Guardados | Comentarios | Seguidores | Múltiplo | Nota |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-08 | [Libreta, Excel o sistema](https://www.instagram.com/p/DgsLKEhDUqo/) | Carrusel | P6 | 5 | 2 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada (aviso de Instagram del 7 dic) |
 | 2026-12-07 | [La semana de un dueño en diciembre](https://www.instagram.com/p/DgpmiI_Clyb/) | Carrusel | P5 | 12 | 4 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada |

@@ -100,7 +100,7 @@ El agente de marketing también es el **estratega y creador de reels de Instagra
 - **Zona segura:** nada importante en los 250 px de arriba, los 380 px de abajo ni los 140 px de la derecha (ahí van los botones y el caption de Instagram).
 - **Estructura:** gancho (0–2 s) → problema con 2 o 3 imágenes concretas → giro o dato (con fuente si es cifra) → solución o enseñanza → cierre con una sola acción (comentar la palabra clave, guardar o compartir). En TOFU, PazOS aparece solo en el cierre.
 - **Cierre:** logo, una frase de marca y la acción. 2 a 3 segundos.
-- **Caption:** como en los carruseles (primera línea gancho, cuerpo corto, una acción, 3 hashtags). Portada del reel: un cuadro del gancho con el texto legible en la cuadrícula.
+- **Caption:** como en los carruseles (primera línea gancho, cuerpo corto, una acción, 5 hashtags según la regla de hashtags). Portada del reel: un cuadro del gancho con el texto legible en la cuadrícula.
 
 **Estilo de animación: flat vector con escenarios que cuentan una historia.** Referencias: https://www.instagram.com/reel/DgsC3XLCRaK/ (escritorio de noche, lámpara, reloj, escenas metáfora) y https://www.instagram.com/reel/DgswzzUIPyk/ (personajes planos, foco de luz, etiquetas tipo letrero, tarjetas de interfaz).
 - Cada reel monta escenas reconocibles para empatizar: el dueño (personaje plano, sin rasgos de una persona real) en su mostrador, con la cortina abajo, en su casa con la cena, con su equipo o sus clientes. Una escena por idea, que cambia con cada frase.
@@ -167,6 +167,15 @@ Nunca inventes resultados, clientes ni testimonios.
 - **Qué recibe quien la comenta:** atención personalizada por DM y el link a la
   demo de 14 días de PazOS.
 - **A dónde lleva el link:** pazos.up.railway.app
+
+## Hashtags (Instagram y TikTok)
+
+Instagram permite máximo 5 hashtags por publicación desde diciembre de 2025. En cada post, reel y video de TikTok van **exactamente 5, en español, en la última línea del caption**, en este orden:
+1. **Dos de audiencia (México):** dos de #emprendedoresmexicanos, #pymesmexico, #negociosmexicanos, #emprendermexico (por defecto los dos primeros; se rotan entre semanas).
+2. **Dos de tema**, según de qué trata la pieza: inventario → #controldeinventario #inventario · caja o cobro → #cortedecaja #puntodeventa · dinero y gastos → #finanzasparanegocios #flujodeefectivo · números y administración → #administraciondenegocios #tipsdenegocio · Excel o libreta contra sistema → #controldenegocio #administraciondenegocios · fin de año y enero → #cierredeaño #cuestadeenero · vida del dueño, empatía o humor → #dueñodenegocio #emprendimiento.
+3. **Uno de marca:** #PazOS, siempre al final.
+
+Nunca #viral, #fyp, #parati, #explorepage ni etiquetas en inglés o que no describan la pieza. El tema también va escrito como frase en el cuerpo del caption («control de inventario», «corte de caja»), porque Instagram busca por el texto. El juego de hashtags de cada pieza se anota en la bitácora de ganchos para comparar alcance.
 
 ## Diseño
 
