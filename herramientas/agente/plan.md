@@ -35,7 +35,7 @@ JUE 17  8:00  CARRUSEL 6  MIEDO            TOFU  Si faltas una semana, ¿qué pa
 VIE 18 13:00  STORY       MIEDO            BOFU  Tú ves todo, tu equipo solo lo suyo (sticker de link a la demo)
 
 ## Semana 5 · 19 – 25 dic (arranca la Fase 2 · Autoridad: 30% TOFU, 50% MOFU, 20% BOFU)
-Presupuesto de diciembre: 18 programadas del 1 al 18 dic en Instagram; la del 3 dic falló y no cuenta, así que se publican como máximo 17. El reel 03 se adelantó al VIE 11 dic 19:00 (Instagram + TikTok, ya programado en Metricool, id 463416193): suma 19. Queda 1. El último del feed antes de esta semana es un post (jue 17), así que la que queda es un reel. Antes de programar, confirmar con getScheduledPosts y con lo publicado que de verdad queda 1. El último del feed es un post (jue 17), así que sigue reel.
+Presupuesto de diciembre: 18 programadas del 1 al 18 dic en Instagram; la del 3 dic falló y no cuenta, así que se publican como máximo 17. El reel 03 se adelantó al VIE 11 dic 19:00 (Instagram + TikTok, ya programado en Metricool, id 463438721, voz v2 aprobada por Mauricio): suma 19. Queda 1. El último del feed antes de esta semana es un post (jue 17), así que la que queda es un reel. Antes de programar, confirmar con getScheduledPosts y con lo publicado que de verdad queda 1. El último del feed es un post (jue 17), así que sigue reel.
 MAR 22 19:00  REEL (solo Instagram)  EDUCACIÓN  MOFU  Reel nuevo con voz de Silverio, gancho H1 «El faltante no está en la caja»  CTA POS
 (El reel 03 «Inventario a ojo», gancho E1, ya salió el vie 11 dic en Instagram y TikTok.)
 
