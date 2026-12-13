@@ -36,7 +36,7 @@ VIE 18 13:00  STORY       MIEDO            BOFU  Tú ves todo, tu equipo solo lo
 
 ## Semana 5 · 19 – 25 dic (arranca la Fase 2 · Autoridad: 30% TOFU, 50% MOFU, 20% BOFU)
 Presupuesto de diciembre: 18 programadas del 1 al 18 dic en Instagram; la del 3 dic falló y no cuenta, así que se publican como máximo 17. El reel 03 se adelantó al VIE 11 dic 19:00 (Instagram + TikTok, ya programado en Metricool, id 463438721, voz v2 aprobada por Mauricio): suma 19. Queda 1. El último del feed antes de esta semana es un post (jue 17), así que la que queda es un reel. Antes de programar, confirmar con getScheduledPosts y con lo publicado que de verdad queda 1. El último del feed es un post (jue 17), así que sigue reel.
-MAR 22 19:00  REEL (solo Instagram)  EDUCACIÓN  MOFU  Reel nuevo con voz de Silverio, gancho H1 «El faltante no está en la caja»  CTA POS
+MAR 22 19:00  REEL (solo Instagram)  MIEDO  MOFU  Reel nuevo con voz de Silverio, gancho H1 «Desde que contrataste, la caja no cuadra»: el dueño contrata a su primer empleado, el corte empieza a fallar y no sabe en qué turno; giro: con varios empleados y «Personal y permisos» cada quien cobra con su usuario y tú ves todo  CTA POS · segmento: negocio en crecimiento
 (El reel 03 «Inventario a ojo», gancho E1, ya salió el vie 11 dic en Instagram y TikTok.)
 
 ## Semana 6 · 26 dic – 1 ene
@@ -49,4 +49,5 @@ SÁB 2 reel · LUN 4 post · MAR 5 reel + TikTok · MIÉ 6 story · JUE 7 post
 SÁB 9 reel · LUN 11 post · MAR 12 reel + TikTok
 SÁB 16 reel · LUN 18 post · MAR 19 reel + TikTok · MIÉ 20 story · JUE 21 post
 SÁB 23 reel · LUN 25 post · MAR 26 reel + TikTok
+Segmento desde el 12 dic: negocios en crecimiento (principal) e inversionistas que abren negocio (1 o 2 piezas al mes). Temas de enero, uno por semana como eje: semana 1 equipo y permisos · semana 2 varias sucursales · semana 3 gastos, proveedores y estado de resultados · semana 4 módulos por giro (restaurante con pantalla de cocina y barra y merma; pilates con agenda y recordatorios) y Maurice IA. Una pieza al mes para inversionistas (gancho H6).
 Prueba de ganchos en enero (ver ganchos.md): primera ronda, un reel por gancho en este orden: sáb 2 H1 · mar 5 H2 · sáb 9 H3 · mar 12 H4 · sáb 16 H5 (si el contador ya revisó la lista; si no, H1b). Segunda ronda con lo que digan los datos al 7 días: mar 19 y sáb 23 repiten los dos ganchos con mejor % que pasa de 3 s; mar 26 prueba una variante del mejor. Las portadas de los posts rotan P1, P2, P3 y P6 (P4 quedó muy abajo en la línea base; se vuelve a probar solo una vez).

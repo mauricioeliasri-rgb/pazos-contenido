@@ -9,11 +9,12 @@ Origen de los ganchos: reporte «Reporte de ganchos: 6 reels virales y 5 ganchos
 | ID | Estructura | Gancho base (0–3 s) | Texto en pantalla | Estado |
 | --- | --- | --- | --- | --- |
 | E1 | Historia en escenas (escena reconocible + giro) | «Diciembre. Tu mejor mes.» | Diciembre. Tu mejor mes. | En prueba (reel 03, vie 11 dic 19:00, Instagram + TikTok) |
-| H1 | Consecuencia de un error común | «Si cuentas la caja tres veces, el faltante no está en la caja.» | El faltante no está en la caja | Sin probar |
-| H2 | Autoprueba en el segundo uno | «Contesta sin abrir tu libreta: ¿cuánto vendiste ayer?» | ¿Cuánto vendiste ayer? Sin ver | Sin probar |
-| H3 | Objeto de diario con verdad incómoda | «Tu banco te avisa cada peso que sale. Tu negocio, no.» | Tu banco te avisa. Tu negocio, no. | Sin probar |
-| H4 | Acertijo con números | «Vendiste doce mil pesos esta semana y te quedan mil quinientos. ¿Dónde está el resto?» | Vendiste $12,000. ¿Dónde está el resto? | Sin probar |
-| H5 | Lista tapada que se destapa | «Roba esta lista antes del 31: lo que tu contador te va a pedir en enero.» | Lo que tu contador te pedirá en enero | Sin probar (revisar con contador antes) |
+| H1 | Consecuencia de un error común | «Desde que contrataste, la caja ya no cuadra… y no es mala suerte.» | Desde que contrataste, la caja no cuadra | Sin probar |
+| H2 | Autoprueba en el segundo uno | «Contesta sin abrir nada: ¿cuánto vendió cada sucursal ayer?» | ¿Cuánto vendió cada sucursal ayer? | Sin probar |
+| H3 | Objeto de diario con verdad incómoda | «Tu banco te avisa cada peso que sale. Tu negocio, no.» (puente: gastos y estado de resultados) | Tu banco te avisa. Tu negocio, no. | Sin probar |
+| H4 | Acertijo con números | «Este mes vendiste doce mil pesos más… y te quedó lo mismo. ¿Dónde está la diferencia?» | Vendes más y te queda lo mismo | Sin probar |
+| H5 | Lista tapada que se destapa | «Roba esta lista antes de abrir tu segunda sucursal.» | Antes de abrir tu segunda sucursal | Sin probar |
+| H6 | Lista tapada para inversionistas | «Vas a abrir un negocio. Esto tiene que estar en orden antes del primer día.» | Antes de abrir, esto en orden | Sin probar (segmento inversionistas) |
 
 Estructuras de portada ya usadas en posts del feed (línea base):
 - **P1 Escena de dolor con número:** «Son las 10 de la noche… y el corte no cuadra. Faltan $350.»
@@ -23,7 +24,7 @@ Estructuras de portada ya usadas en posts del feed (línea base):
 - **P5 Empatía:** «Hay días en que todo llega junto…»
 - **P6 Comparativa:** «Libreta, Excel o sistema.»
 
-Indicaciones de voz y entrega por gancho (detalle en el reporte de ganchos): **H1** firme y sobria, pausa larga antes de «el faltante», acento en «tres» y «no está», tono que cae. **H2** imperativo cercano en «Contesta», «ayer» sostenido, 3 s de silencio en la edición, consecuencia lenta y grave. **H3** contraste: primera mitad neutra, «Tu negocio, no» lento y bajo, «no» seco. **H4** contador que repasa cuentas: cifras limpias, pausa larga y pregunta lenta sin subir al final. **H5** urgente y cómplice, el más rápido, respiro antes de cada renglón, consecuencia lenta («enero se va»).
+Indicaciones de voz y entrega por gancho (detalle en el reporte de ganchos): **H1** firme y sobria, pausa larga antes de «y no es mala suerte», acento en «contrataste» y «no cuadra», tono que cae. **H2** imperativo cercano en «Contesta», «cada sucursal» y «ayer» acentuados, 3 s de silencio en la edición, consecuencia lenta y grave. **H3** contraste: primera mitad neutra, «Tu negocio, no» lento y bajo, «no» seco. **H4** contador que repasa cuentas: «doce mil pesos más» limpio, pausa larga antes de «y te quedó lo mismo», pregunta lenta sin subir al final. **H5** urgente y cómplice, el más rápido, acento en «Roba» y «segunda sucursal», respiro antes de cada renglón. **H6** sereno y seguro, como asesor de inversión: ritmo pausado, acento en «antes del primer día».
 
 Un gancho nuevo entra con el siguiente ID libre (H6, H7…; P7…) y su estructura. Una variante de un gancho ganador conserva la estructura y lleva sufijo (H1b, H1c).
 

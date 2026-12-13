@@ -9,10 +9,29 @@ Perfil de voz para las skills de Instagram. Los campos marcados como
 
 - **Marca:** PazOS, de Devacta – Soluciones Integrales Tecnológicas
 - **Handle:** @paz.os_mx
-- **Qué hago, en una frase:** PazOS es un ERP/punto de venta para pequeños negocios.
-- **A quién le hablo:** dueños de pequeños negocios de cualquier giro,
-  emprendedores y gente interesada en los negocios.
-- **Qué vendo:** PazOS (ERP/POS para pequeños negocios).
+- **Qué hago, en una frase:** PazOS es el ERP con punto de venta para negocios que están creciendo: varias sucursales, equipo, gastos, proveedores y números claros en un solo lugar.
+- **Qué vendo:** PazOS (ERP/POS para pequeños negocios en crecimiento).
+
+## A quién le hablo (segmentos, desde el 12 dic 2026)
+
+1. **Principal: pequeños negocios que están creciendo.** Ya venden todos los días y su operación necesita administrarse y mejorar. Se reconocen por señales visibles, no por cifras:
+   - ya contrató a su primer empleado o tiene equipo por turnos;
+   - abrió o está por abrir una segunda sucursal;
+   - le compra a varios proveedores y el inventario ya no cabe en la cabeza;
+   - necesita números para el banco, un crédito, un socio o el contador;
+   - el dueño ya no puede estar en el mostrador todo el día.
+   Giros con módulo propio: restaurantes y bares (pantalla de cocina y barra, merma) y estudios de pilates o negocios con citas (agenda y recordatorios).
+2. **Secundario: inversionistas que van a abrir un negocio** y tienen presupuesto para empezar desde el día uno con un ERP. Todavía no tienen el problema: quieren abrir con orden y vigilar el negocio sin estar ahí. Reciben 1 o 2 piezas al mes, de decisión (abrir con orden, checklist de apertura, ver tu negocio desde el celular, cuánto cuesta no tener control), con CTA de palabra clave ERP y conversación por DM.
+3. **No es el objetivo:** el micronegocio de bajo presupuesto que solo necesita cobrar; para eso usa un POS gratis. No se le habla en contra ni se le desprecia: el contenido le habla a quien quiere o va a crecer.
+
+**Reglas por el cambio de segmento:**
+- No presumir como diferencia lo que un POS gratis ya hace (cobrar, ver existencias, alertas de stock bajo). Mostrar lo que da el crecimiento: varias sucursales, varios empleados y permisos, gastos, proveedores, estado de resultados, merma, agenda y recordatorios, pantallas de cocina y barra, Maurice IA.
+- Nunca nombrar a otras marcas (Loyverse ni ninguna). Se dice «tu app de cobro gratis» o «tu POS gratis», sin burlas.
+- Tono de aliado aspiracional: le hablamos a alguien que va hacia arriba y quiere control, no a alguien que sobrevive.
+
+## Funciones reales de PazOS (solo estas se muestran)
+
+Punto de venta y corte de caja por forma de pago · **varios establecimientos (sucursales)** · **varios empleados**, con «Personal y permisos» (tú ves todo, tu equipo solo lo suyo) · **gestión de gastos** · **gestión de proveedores** · inventario · **merma de alimentos** · **estado de resultados** · **módulos por giro**: restaurante (con **pantalla de cocina y barra** para preparar pedidos) y pilates · **agenda de citas** y **recordatorios** · **personalización de colores** · **Maurice IA**, tutor y asesor dentro de PazOS · demo de 14 días. Cualquier otra función se confirma con Mauricio antes de mostrarla.
 - **Idioma:** español de México.
 
 ## Formatos
@@ -35,7 +54,7 @@ Perfil de voz para las skills de Instagram. Los campos marcados como
 
 ## Estrategia: posicionamiento en 3 fases (19 nov 2026 – 18 feb 2027)
 
-**Posicionamiento:** para dueños de pequeños negocios en México que operan con Excel o libreta, PazOS es el aliado que pone su operación en calma (ventas, inventario, caja y números) sin que sea caro ni complicado. Todo el contenido de los 3 meses empuja esta idea; cada post dice en qué fase está y elige formato, CTA y métricas según la fase.
+**Posicionamiento:** para negocios en México que están creciendo (más empleados, más sucursales, más proveedores) y para inversionistas que abren uno, PazOS es el aliado que mantiene el control mientras el negocio crece: ventas, equipo, gastos, proveedores y resultados en un solo lugar, sin que sea caro ni complicado. Todo el contenido empuja esta idea; cada post dice en qué fase está y elige formato, CTA y métricas según la fase.
 
 **Fase 1 · Reconocimiento: "Te entendemos" (19 nov – 18 dic 2026)**
 - Objetivo: alcance y seguidores; que el dueño se reconozca en el problema.
@@ -46,14 +65,14 @@ Perfil de voz para las skills de Instagram. Los campos marcados como
 
 **Fase 2 · Autoridad: "Así se hace" (19 dic 2026 – 18 ene 2027)**
 - Objetivo: que PazOS sea la referencia para ordenar un pequeño negocio.
-- Temas: cierre de año, inventario de fin de año, metas y números de enero, Excel contra sistema, PazOS en acción (capturas y mockups) como solución a cada problema de la fase 1.
+- Temas: los dolores de crecer (el primer empleado, la segunda sucursal, vender más y ganar lo mismo, proveedores, gastos que no se ven), cierre de año con estado de resultados, metas de enero, «tu POS gratis ya no te alcanza», PazOS en acción (capturas y mockups) mostrando sus funciones de crecimiento. Para inversionistas: abrir con orden desde el día uno.
 - Mezcla: 50% enseña, 30% producto mostrado como solución, 20% opinión e historia.
 - CTA: palabra clave en todos los carruseles; stories con preguntas y quiz.
 - Métricas: guardados, comentarios con palabra clave, visitas al perfil, clics al link.
 
 **Fase 3 · Conversión: "Pruébalo" (19 ene – 18 feb 2027)**
 - Objetivo: demos de 14 días.
-- Temas: cómo empezar paso a paso, migrar desde Excel (importar clientes e inventario), objeciones (precio, "es complicado", "es para empresas grandes"), qué pasa en los 14 días de prueba, resultados y testimonios reales cuando existan (nunca inventados).
+- Temas: cómo empezar paso a paso, migrar desde Excel o desde tu app de cobro gratis (importar clientes e inventario), objeciones (precio, "es complicado", "es para empresas grandes"), qué pasa en los 14 días de prueba, resultados y testimonios reales cuando existan (nunca inventados).
 - Mezcla: 40% producto y demostración, 30% objeciones, 20% prueba social real o "cómo empezar", 10% oferta directa.
 - CTA: palabra clave en todos los posts y link a la demo en stories.
 - Métricas: DMs recibidos, demos iniciadas, demos convertidas.
@@ -172,7 +191,7 @@ Nunca inventes resultados, clientes ni testimonios.
 
 Instagram permite máximo 5 hashtags por publicación desde diciembre de 2025. En cada post, reel y video de TikTok van **exactamente 5, en español, en la última línea del caption**, en este orden:
 1. **Dos de audiencia (México):** dos de #emprendedoresmexicanos, #pymesmexico, #negociosmexicanos, #emprendermexico (por defecto los dos primeros; se rotan entre semanas).
-2. **Dos de tema**, según de qué trata la pieza: inventario → #controldeinventario #inventario · caja o cobro → #cortedecaja #puntodeventa · dinero y gastos → #finanzasparanegocios #flujodeefectivo · números y administración → #administraciondenegocios #tipsdenegocio · Excel o libreta contra sistema → #controldenegocio #administraciondenegocios · fin de año y enero → #cierredeaño #cuestadeenero · vida del dueño, empatía o humor → #dueñodenegocio #emprendimiento.
+2. **Dos de tema**, según de qué trata la pieza: inventario → #controldeinventario #inventario · caja o cobro → #cortedecaja #puntodeventa · dinero y gastos → #finanzasparanegocios #flujodeefectivo · números y administración → #administraciondenegocios #tipsdenegocio · Excel o libreta contra sistema → #controldenegocio #administraciondenegocios · fin de año y enero → #cierredeaño #cuestadeenero · vida del dueño, empatía o humor → #dueñodenegocio #emprendimiento · equipo y sucursales → #administraciondenegocios #crecimientoempresarial · restaurantes y bares → #restaurantes #administracionderestaurantes · pilates y citas → #estudiodepilates #pilates · inversionistas y abrir negocio → #inversionistas #abrirunnegocio.
 3. **Uno de marca:** #PazOS, siempre al final.
 
 Nunca #viral, #fyp, #parati, #explorepage ni etiquetas en inglés o que no describan la pieza. El tema también va escrito como frase en el cuerpo del caption («control de inventario», «corte de caja»), porque Instagram busca por el texto. El juego de hashtags de cada pieza se anota en la bitácora de ganchos para comparar alcance.
