@@ -36,11 +36,11 @@ VIE 18 13:00  STORY       MIEDO            BOFU  Tú ves todo, tu equipo solo lo
 
 ## Semana 5 · 19 – 25 dic (arranca la Fase 2 · Autoridad: 30% TOFU, 50% MOFU, 20% BOFU)
 Presupuesto de diciembre: 18 programadas del 1 al 18 dic en Instagram; la del 3 dic falló y no cuenta, así que se publican como máximo 17. El reel 03 se adelantó al VIE 11 dic 19:00 (Instagram + TikTok, ya programado en Metricool, id 463438721, voz v2 aprobada por Mauricio): suma 19. Queda 1. El último del feed antes de esta semana es un post (jue 17), así que la que queda es un reel. Antes de programar, confirmar con getScheduledPosts y con lo publicado que de verdad queda 1. El último del feed es un post (jue 17), así que sigue reel.
-MAR 22 19:00  REEL (solo Instagram)  MIEDO  MOFU  Reel nuevo con voz de Silverio, gancho H1 «Desde que contrataste, la caja no cuadra»: el dueño contrata a su primer empleado, el corte empieza a fallar y no sabe en qué turno; giro: con varios empleados y «Personal y permisos» cada quien cobra con su usuario y tú ves todo  CTA POS · segmento: negocio en crecimiento
+MAR 22 19:00  REEL (solo Instagram)  MIEDO  MOFU  [PRODUCIDO el 13 dic: video en la carpeta de Mauricio, voz generada en ElevenLabs; falta unir la voz, subir al repo y programar]  Reel nuevo con voz de Silverio, gancho H1 «Desde que contrataste, la caja no cuadra»: el dueño contrata a su primer empleado, el corte empieza a fallar y no sabe en qué turno; giro: con varios empleados y «Personal y permisos» cada quien cobra con su usuario y tú ves todo  CTA POS · segmento: negocio en crecimiento
 (El reel 03 «Inventario a ojo», gancho E1, ya salió el vie 11 dic en Instagram y TikTok.)
 
 ## Semana 6 · 26 dic – 1 ene
-Sin publicaciones nuevas: diciembre ya llegó a 20. La siguiente pieza del feed es un reel (el último fue el post del jue 24).
+Sin publicaciones nuevas: diciembre ya llegó a 20. El último del feed es el reel del mar 22, así que el sáb 2 ene puede ir reel (dos reels seguidos, una de las dos veces del mes) o se cambia el orden a lun 4 post primero.
 
 ## Enero 2027 (Fase 2 · Autoridad hasta el 18 ene; Fase 3 · Conversión desde el 19)
 20 publicaciones: 8 reels, 8 posts de feed y 4 stories. Semana tipo: sáb 9:00 reel · lun 8:00 post · mar 19:00 reel · mié 13:00 story · jue 8:00 post (sin dos reels ni dos posts seguidos en el feed). Los reels se planean con guion completo en español y se producen con la skill reels-flat-vector-pazos; siempre con voz de Silverio (sin voz no se publican: quedan como borrador).
@@ -50,4 +50,10 @@ SÁB 9 reel · LUN 11 post · MAR 12 reel + TikTok
 SÁB 16 reel · LUN 18 post · MAR 19 reel + TikTok · MIÉ 20 story · JUE 21 post
 SÁB 23 reel · LUN 25 post · MAR 26 reel + TikTok
 Segmento desde el 12 dic: negocios en crecimiento (principal) e inversionistas que abren negocio (1 o 2 piezas al mes). Temas de enero, uno por semana como eje: semana 1 equipo y permisos · semana 2 varias sucursales · semana 3 gastos, proveedores y estado de resultados · semana 4 módulos por giro (restaurante con pantalla de cocina y barra y merma; pilates con agenda y recordatorios) y Maurice IA. Una pieza al mes para inversionistas (gancho H6).
-Prueba de ganchos en enero (ver ganchos.md): primera ronda, un reel por gancho en este orden: sáb 2 H1 · mar 5 H2 · sáb 9 H3 · mar 12 H4 · sáb 16 H5 (si el contador ya revisó la lista; si no, H1b). Segunda ronda con lo que digan los datos al 7 días: mar 19 y sáb 23 repiten los dos ganchos con mejor % que pasa de 3 s; mar 26 prueba una variante del mejor. Las portadas de los posts rotan P1, P2, P3 y P6 (P4 quedó muy abajo en la línea base; se vuelve a probar solo una vez).
+Prueba de ganchos en enero (ver ganchos.md): H1 ya se usa el mar 22 dic, así que no puede ir en el reel siguiente. Primera ronda en este orden: sáb 2 H2 · mar 5 H1 (segundo uso) · sáb 9 H3 · mar 12 H4 · sáb 16 H5 (si el contador ya revisó la lista; si no, H1b). Segunda ronda con lo que digan los datos al 7 días: mar 19 y sáb 23 repiten los dos ganchos con mejor % que pasa de 3 s; mar 26 prueba una variante del mejor. Las portadas de los posts rotan P1, P2, P3 y P6 (P4 quedó muy abajo en la línea base; se vuelve a probar solo una vez).
+
+## Corrida del 13 dic (semana 5)
+- Medido: los posts del 5, 7 y 8 dic a 7 días (sin cambios); reel 03 (E1) preliminar a ~44 h: 252 vistas en Instagram, 30% pasa de 3 s; 89 vistas en TikTok. Cuenta: ya no limitada según la regla (53%).
+- Presupuesto de diciembre confirmado en Metricool: 19 de 20 (6 posts publicados del 1 al 12 dic sin contar el del 3 que falló, reel 03 en Instagram y TikTok, stories del plan y los 3 posts + 2 stories pendientes del 14 al 18). Queda 1: el reel del mar 22, solo Instagram (TikTok sería la 21).
+- Reel «Desde que contrataste» (H1) producido con la plantilla r03, 14 escenas sincronizadas con la voz real de Silverio (34.8 s). Guion en herramientas/semana5/guion_semana5.md, código en herramientas/reels/mar22_contrataste/.
+- Pendiente: esta corrida no tuvo permiso de escritura en el repo (no se pudo subir nada ni programar en Metricool, que necesita las URLs raw) y no pudo traer el MP3 de la voz desde Descargas.

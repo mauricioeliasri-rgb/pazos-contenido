@@ -9,7 +9,7 @@ Origen de los ganchos: reporte «Reporte de ganchos: 6 reels virales y 5 ganchos
 | ID | Estructura | Gancho base (0–3 s) | Texto en pantalla | Estado |
 | --- | --- | --- | --- | --- |
 | E1 | Historia en escenas (escena reconocible + giro) | «Diciembre. Tu mejor mes.» | Diciembre. Tu mejor mes. | En prueba (reel 03, vie 11 dic 19:00, Instagram + TikTok) |
-| H1 | Consecuencia de un error común | «Desde que contrataste, la caja ya no cuadra… y no es mala suerte.» | Desde que contrataste, la caja no cuadra | Sin probar |
+| H1 | Consecuencia de un error común | «Desde que contrataste, la caja ya no cuadra… y no es mala suerte.» | Desde que contrataste, la caja no cuadra | En prueba (uso 1: reel «Desde que contrataste», mar 22 dic 19:00, solo Instagram; producido el 13 dic, falta unir la voz y programar) |
 | H2 | Autoprueba en el segundo uno | «Contesta sin abrir nada: ¿cuánto vendió cada sucursal ayer?» | ¿Cuánto vendió cada sucursal ayer? | Sin probar |
 | H3 | Objeto de diario con verdad incómoda | «Tu banco te avisa cada peso que sale. Tu negocio, no.» (puente: gastos y estado de resultados) | Tu banco te avisa. Tu negocio, no. | Sin probar |
 | H4 | Acertijo con números | «Este mes vendiste doce mil pesos más… y te quedó lo mismo. ¿Dónde está la diferencia?» | Vendes más y te queda lo mismo | Sin probar |
@@ -72,9 +72,9 @@ Más reciente arriba. Una fila por pieza medida a los 7 días.
 
 | Publicada | Pieza | Formato (red) | Gancho (y hashtags de tema) | Vistas | Alcance | Pasa 3 s | Salta 3 s | Retención | Compartidos | Guardados | Comentarios | Seguidores | Múltiplo | Nota |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-08 | [Libreta, Excel o sistema](https://www.instagram.com/p/DgsLKEhDUqo/) | Carrusel | P6 | 5 | 2 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada (aviso de Instagram del 7 dic) |
-| 2026-12-07 | [La semana de un dueño en diciembre](https://www.instagram.com/p/DgpmiI_Clyb/) | Carrusel | P5 | 12 | 4 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada |
-| 2026-12-05 | [Bingo del dueño](https://www.instagram.com/p/Dgkj8JBiIFr/) | Imagen | P4 | 22 | 3 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada |
+| 2026-12-08 | [Libreta, Excel o sistema](https://www.instagram.com/p/DgsLKEhDUqo/) | Carrusel | P6 | 5 | 2 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada (aviso de Instagram del 7 dic). Remedido a 7 días el 13 dic: sin cambios |
+| 2026-12-07 | [La semana de un dueño en diciembre](https://www.instagram.com/p/DgpmiI_Clyb/) | Carrusel | P5 | 12 | 4 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada. Remedido a 7 días el 13 dic: sin cambios |
+| 2026-12-05 | [Bingo del dueño](https://www.instagram.com/p/Dgkj8JBiIFr/) | Imagen | P4 | 22 | 3 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada. Remedido a 7 días el 13 dic: sin cambios |
 | 2026-12-01 | [Cierra el año en orden](https://www.instagram.com/p/DgaJ9v-iLry/) | Carrusel | P3 | 237 | 193 | – | – | – | 1 | 0 | 0 | 0 | 0.63 | |
 | 2026-11-30 | [Sabemos lo que es administrar los gastos](https://www.instagram.com/p/DgXlEUbiO19/) | Imagen | P5 | 323 | 258 | – | – | – | 1 | 0 | 0 | 1 | 0.86 | |
 | 2026-11-28 | [¿Qué tipo de dueño eres?](https://www.instagram.com/p/DgSic3uCoEP/) | Carrusel | P4 | 20 | 6 | – | – | – | – | 0 | 0 | 0 | 0.05 | |
@@ -86,4 +86,15 @@ Línea base (posts del 21 nov al 1 dic, antes de la limitación): mediana de 377
 
 ## 6. Clasificación actual
 
-Sin reels medidos todavía. Primer dato: E1 (reel 03, publicado el vie 11 dic) se mide el domingo 20 dic. Se publicó con la cuenta todavía limitada: su dato se anota pero no cuenta para veredicto si la salud de la cuenta sigue baja.
+Actualizada el 13 dic 2026. Todavía no hay ningún reel con 7 días cumplidos, así que no hay clasificación ni veredictos de reels.
+
+**Dato preliminar (no cuenta para veredicto):** E1, reel 03 «Inventario a ojo», publicado el vie 11 dic a las 19:03, medido el 13 dic con unas 44 horas:
+- Instagram: 252 vistas, 218 cuentas alcanzadas, 30% pasa de 3 s, 70% lo salta en los primeros 3 s, tiempo promedio 5.3 s, 1 compartido, 0 guardados, 2 comentarios, 1 repost. Hashtags de tema: #controldeinventario #inventario.
+- TikTok: 89 vistas, 0 compartidos, 0 comentarios (tiempo promedio y % completo todavía sin dato).
+- Se mide a 7 días el domingo 20 dic y entra a la bitácora.
+
+**Salud de la cuenta (13 dic):** mediana de alcance de las últimas 5 publicaciones = 120 (reel 11 dic 218, post 12 dic 121, post 10 dic 120, post 8 dic 2, post 7 dic 4); mediana de las 8 anteriores disponibles = 225.5. 120 es el 53%, arriba del 30%: según la regla, la cuenta ya no está limitada. Los posts del 10 y 12 dic (168 y 149 vistas) siguen abajo de la línea base de 377.
+
+**Posts del feed (línea base, sin veredicto formal):** P1, P2 y P3 (escena de dolor, número, cuenta regresiva) siguen arriba de la mediana; P4 (identidad y humor) abajo en sus dos usos (20 y 22 vistas, el segundo con la cuenta limitada).
+
+**Ganchos de la semana del 19 al 25 dic:** solo hay espacio para 1 pieza (diciembre llega a 20). Va **H1** en el reel del mar 22: es la primera prueba de un gancho de crecimiento (primer empleado), no repite el gancho del reel anterior (E1) y adelanta la rotación de enero. Para no repetir gancho en dos reels seguidos, enero cambia a: sáb 2 H2 · mar 5 H1 (segundo uso) · sáb 9 H3 · mar 12 H4 · sáb 16 H5 (o H1b).
