@@ -40,10 +40,10 @@ MAR 22 19:00  REEL (solo Instagram)  MIEDO  MOFU  [PROGRAMADO el 13 dic en Metri
 (El reel 03 «Inventario a ojo», gancho E1, ya salió el vie 11 dic en Instagram y TikTok.)
 
 ## Semana 6 · 26 dic – 1 ene
-Sin publicaciones nuevas: diciembre ya llegó a 20. El último del feed es el reel del mar 22, así que el sáb 2 ene puede ir reel (dos reels seguidos, una de las dos veces del mes) o se cambia el orden a lun 4 post primero.
+[CONFIRMADO en Metricool el 20 dic] Sin publicaciones nuevas: diciembre ya llegó a 20. El último del feed es el reel del mar 22, así que el sáb 2 ene puede ir reel (dos reels seguidos, una de las dos veces del mes) o se cambia el orden a lun 4 post primero.
 
 ## Enero 2027 (Fase 2 · Autoridad hasta el 18 ene; Fase 3 · Conversión desde el 19)
-20 publicaciones: 8 reels, 8 posts de feed y 4 stories. Semana tipo: sáb 9:00 reel · lun 8:00 post · mar 19:00 reel · mié 13:00 story · jue 8:00 post (sin dos reels ni dos posts seguidos en el feed). Los reels se planean con guion completo en español y se producen con la skill reels-flat-vector-pazos; siempre con voz de Silverio (sin voz no se publican: quedan como borrador).
+20 publicaciones: 8 reels en Instagram, 4 de ellos también en TikTok, 6 posts de feed y 2 stories. Semana tipo: sáb 9:00 reel · lun 8:00 post · mar 19:00 reel · mié 13:00 story · jue 8:00 post (nunca dos posts seguidos en el feed). Los reels se planean con guion completo en español y se producen con la skill reels-flat-vector-pazos; siempre con voz de Silverio (sin voz no se publican: quedan como borrador).
 Calendario base de enero (20 = 8 reels IG + 4 TikTok + 6 posts + 2 stories):
 SÁB 2 reel · LUN 4 post · MAR 5 reel + TikTok · MIÉ 6 story · JUE 7 post
 SÁB 9 reel · LUN 11 post · MAR 12 reel + TikTok
@@ -57,3 +57,12 @@ Prueba de ganchos en enero (ver ganchos.md): H1 ya se usa el mar 22 dic, así qu
 - Presupuesto de diciembre confirmado en Metricool: 19 de 20 (6 posts publicados del 1 al 12 dic sin contar el del 3 que falló, reel 03 en Instagram y TikTok, stories del plan y los 3 posts + 2 stories pendientes del 14 al 18). Queda 1: el reel del mar 22, solo Instagram (TikTok sería la 21).
 - Reel «Desde que contrataste» (H1) producido con la plantilla r03, 14 escenas sincronizadas con la voz real de Silverio (34.8 s). Guion en herramientas/semana5/guion_semana5.md, código en herramientas/reels/mar22_contrataste/.
 - Pendiente de esta corrida, resuelto el 13 dic en otra sesión: guion, ganchos.md, plan.md, código del reel, video, portada y voz (voces/semana5/mar22_contrataste.mp3) subidos al repo; reel programado en Metricool; fila del 22 dic en «Listo».
+
+## Corrida del 20 dic (semana 6)
+- Presupuesto de diciembre confirmado en Metricool: 19 publicadas (9 posts, 8 stories, reel 03 en Instagram y en TikTok) + 1 pendiente (reel del mar 22) = 20 de 20. El post del 3 dic falló y no cuenta. Del 26 al 31 dic no se programa nada; enero empieza el sáb 2, según el calendario base.
+- Las stories se cuentan por su estado «publicado» en Metricool. 7 de las 8 eran de publicación manual y las analíticas de Metricool no muestran ninguna story (tampoco la automática del 4 dic), así que no se pudo comprobar en Instagram.
+- Medido a 7 días: reel 03 (E1) en Instagram y TikTok, posts del 10 dic (P7, estructura nueva) y 12 dic (P4). Ver ganchos.md.
+- Cuenta limitada según la regla (27%, límite 30%): sin veredictos.
+- El reel del mar 22 (H1) sigue programado, con video y portada respondiendo en el repo. No se movió.
+- Las carpetas de la computadora (la de videos y audios, y Downloads) no estaban conectadas en esta sesión. No hizo falta voz esta semana. La corrida del 27 dic sí la necesita: reels del sáb 2 (H2) y mar 5 ene (H1, + TikTok).
+- Siguiente corrida (dom 27 dic): semana del 2 al 8 ene, eje «equipo y permisos». SÁB 2 reel H2 · LUN 4 post · MAR 5 reel H1 + TikTok · MIÉ 6 story · JUE 7 post. Son 6 de las 20 de enero.

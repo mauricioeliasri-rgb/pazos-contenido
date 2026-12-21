@@ -8,7 +8,7 @@ Origen de los ganchos: reporte «Reporte de ganchos: 6 reels virales y 5 ganchos
 
 | ID | Estructura | Gancho base (0–3 s) | Texto en pantalla | Estado |
 | --- | --- | --- | --- | --- |
-| E1 | Historia en escenas (escena reconocible + giro) | «Diciembre. Tu mejor mes.» | Diciembre. Tu mejor mes. | En prueba (reel 03, vie 11 dic 19:00, Instagram + TikTok) |
+| E1 | Historia en escenas (escena reconocible + giro) | «Diciembre. Tu mejor mes.» | Diciembre. Tu mejor mes. | En prueba (uso 1 medido: reel 03, vie 11 dic 19:00, Instagram + TikTok; 30.2% pasa de 3 s) |
 | H1 | Consecuencia de un error común | «Desde que contrataste, la caja ya no cuadra… y no es mala suerte.» | Desde que contrataste, la caja no cuadra | En prueba (uso 1: reel «Desde que contrataste», mar 22 dic 19:00, solo Instagram; programado el 13 dic) |
 | H2 | Autoprueba en el segundo uno | «Contesta sin abrir nada: ¿cuánto vendió cada sucursal ayer?» | ¿Cuánto vendió cada sucursal ayer? | Sin probar |
 | H3 | Objeto de diario con verdad incómoda | «Tu banco te avisa cada peso que sale. Tu negocio, no.» (puente: gastos y estado de resultados) | Tu banco te avisa. Tu negocio, no. | Sin probar |
@@ -23,10 +23,11 @@ Estructuras de portada ya usadas en posts del feed (línea base):
 - **P4 Identidad y humor:** «Todos tenemos un perfil a la hora de cerrar la caja.»
 - **P5 Empatía:** «Hay días en que todo llega junto…»
 - **P6 Comparativa:** «Libreta, Excel o sistema.»
+- **P7 Errores con consecuencia (número + costo futuro):** «3 errores de diciembre que se pagan en enero.»
 
 Indicaciones de voz y entrega por gancho (detalle en el reporte de ganchos): **H1** firme y sobria, pausa larga antes de «y no es mala suerte», acento en «contrataste» y «no cuadra», tono que cae. **H2** imperativo cercano en «Contesta», «cada sucursal» y «ayer» acentuados, 3 s de silencio en la edición, consecuencia lenta y grave. **H3** contraste: primera mitad neutra, «Tu negocio, no» lento y bajo, «no» seco. **H4** contador que repasa cuentas: «doce mil pesos más» limpio, pausa larga antes de «y te quedó lo mismo», pregunta lenta sin subir al final. **H5** urgente y cómplice, el más rápido, acento en «Roba» y «segunda sucursal», respiro antes de cada renglón. **H6** sereno y seguro, como asesor de inversión: ritmo pausado, acento en «antes del primer día».
 
-Un gancho nuevo entra con el siguiente ID libre (H6, H7…; P7…) y su estructura. Una variante de un gancho ganador conserva la estructura y lleva sufijo (H1b, H1c).
+Un gancho nuevo entra con el siguiente ID libre (H7, H8…; P8…) y su estructura. Una variante de un gancho ganador conserva la estructura y lleva sufijo (H1b, H1c).
 
 ## 2. Cómo se prueba
 
@@ -72,6 +73,10 @@ Más reciente arriba. Una fila por pieza medida a los 7 días.
 
 | Publicada | Pieza | Formato (red) | Gancho (y hashtags de tema) | Vistas | Alcance | Pasa 3 s | Salta 3 s | Retención | Compartidos | Guardados | Comentarios | Seguidores | Múltiplo | Nota |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-12 | [Diccionario del dueño en diciembre](https://www.instagram.com/p/Dg2lotxG_2A/) | Carrusel | P4 · #dueñodenegocio | 178 | 142 | – | – | – | 1 | 0 | 0 | 0 | 1.86 | Medido el 20 dic. Múltiplo inflado: la mediana de los 8 posts previos (95.5) incluye posts con la cuenta limitada. Contra la línea base de 377: 0.47. Intención por mil: 5.6 |
+| 2026-12-11 | [Inventario a ojo (reel 03)](https://www.instagram.com/reel/Dg1E_VPvyih/) | Reel (Instagram) | E1 · #controldeinventario #inventario | 254 | 218 | 30.2% | 69.8% | 5.3 s promedio (% sin dato) | 1 | 0 | 2 | – | – | Medido el 20 dic. Primer reel: sin mediana para comparar. 252 vistas a las 44 h y 254 al medir: dejó de repartirse. Intención por mil: 11.8. 1 repost |
+| 2026-12-11 | [Inventario a ojo (reel 03)](https://www.tiktok.com/@pazos.mx/video/7718216844544347410) | Video (TikTok) | E1 · #controldeinventario #inventario | 89 | sin dato | – | – | sin dato | 0 | sin dato | 0 | – | – | Medido el 20 dic. Primer video. Metricool no entrega tiempo promedio, % completo ni alcance. Mismas 89 vistas que el 13 dic |
+| 2026-12-10 | [3 errores de diciembre que se pagan en enero](https://www.instagram.com/p/DgxVAhRlYXa/) | Carrusel | P7 · #cuestadeenero | 169 | 120 | – | – | – | 1 | 0 | 0 | 0 | 1.30 | Medido el 20 dic. Múltiplo inflado (mediana previa 130, con posts limitados). Contra 377: 0.45. Intención por mil: 5.9 |
 | 2026-12-08 | [Libreta, Excel o sistema](https://www.instagram.com/p/DgsLKEhDUqo/) | Carrusel | P6 | 5 | 2 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada (aviso de Instagram del 7 dic). Remedido a 7 días el 13 dic: sin cambios |
 | 2026-12-07 | [La semana de un dueño en diciembre](https://www.instagram.com/p/DgpmiI_Clyb/) | Carrusel | P5 | 12 | 4 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada. Remedido a 7 días el 13 dic: sin cambios |
 | 2026-12-05 | [Bingo del dueño](https://www.instagram.com/p/Dgkj8JBiIFr/) | Imagen | P4 | 22 | 3 | – | – | – | – | 0 | 0 | 0 | – | Cuenta limitada. Remedido a 7 días el 13 dic: sin cambios |
@@ -86,15 +91,24 @@ Línea base (posts del 21 nov al 1 dic, antes de la limitación): mediana de 377
 
 ## 6. Clasificación actual
 
-Actualizada el 13 dic 2026. Todavía no hay ningún reel con 7 días cumplidos, así que no hay clasificación ni veredictos de reels.
+Actualizada el 20 dic 2026. **Cuenta limitada: esta semana no hay veredictos.** Además hay 1 solo reel medido y se necesitan 4 para tener un promedio confiable.
 
-**Dato preliminar (no cuenta para veredicto):** E1, reel 03 «Inventario a ojo», publicado el vie 11 dic a las 19:03, medido el 13 dic con unas 44 horas:
-- Instagram: 252 vistas, 218 cuentas alcanzadas, 30% pasa de 3 s, 70% lo salta en los primeros 3 s, tiempo promedio 5.3 s, 1 compartido, 0 guardados, 2 comentarios, 1 repost. Hashtags de tema: #controldeinventario #inventario.
-- TikTok: 89 vistas, 0 compartidos, 0 comentarios (tiempo promedio y % completo todavía sin dato).
-- Se mide a 7 días el domingo 20 dic y entra a la bitácora.
+**Reels de Instagram (orden por % que pasa de 3 s):**
 
-**Salud de la cuenta (13 dic):** mediana de alcance de las últimas 5 publicaciones = 120 (reel 11 dic 218, post 12 dic 121, post 10 dic 120, post 8 dic 2, post 7 dic 4); mediana de las 8 anteriores disponibles = 225.5. 120 es el 53%, arriba del 30%: según la regla, la cuenta ya no está limitada. Los posts del 10 y 12 dic (168 y 149 vistas) siguen abajo de la línea base de 377.
+| Lugar | Gancho | Usos medidos | Pasa 3 s | Vistas | Múltiplo | Veredicto |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 (único) | E1 Historia en escenas | 1 | 30.2% | 254 | – | En prueba |
+| – | H1 Consecuencia de un error común | 0 (sale mar 22 dic, se mide el 3 ene) | – | – | – | En prueba |
+| – | H2, H3, H4, H5, H6 | 0 | – | – | – | Sin probar |
 
-**Posts del feed (línea base, sin veredicto formal):** P1, P2 y P3 (escena de dolor, número, cuenta regresiva) siguen arriba de la mediana; P4 (identidad y humor) abajo en sus dos usos (20 y 22 vistas, el segundo con la cuenta limitada).
+TikTok: E1 con 89 vistas; no alcanza para confirmar ni contradecir.
 
-**Ganchos de la semana del 19 al 25 dic:** solo hay espacio para 1 pieza (diciembre llega a 20). Va **H1** en el reel del mar 22: es la primera prueba de un gancho de crecimiento (primer empleado), no repite el gancho del reel anterior (E1) y adelanta la rotación de enero. Para no repetir gancho en dos reels seguidos, enero cambia a: sáb 2 H2 · mar 5 H1 (segundo uso) · sáb 9 H3 · mar 12 H4 · sáb 16 H5 (o H1b).
+**Posts del feed (sin veredicto; vistas por uso):** P1 433 · P2 430 · P3 436 y 237 · P5 323 y 12* · P7 169 · P4 20, 22* y 178 · P6 5*. El asterisco marca los publicados del 5 al 8 dic, con la cuenta limitada.
+
+**Salud de la cuenta (20 dic): limitada.** Mediana de alcance de las últimas 5 publicaciones = 42 (post 17 dic 42, post 15 dic 4, post 14 dic 6, post 12 dic 142, reel 11 dic 218). Mediana de las 10 anteriores = 156.5 (20 nov al 10 dic). 42 es el 27%, abajo del límite de 30%. Matiz: los posts del 14, 15 y 17 dic todavía no cumplen 7 días, así que pueden subir un poco.
+- Hay dos grupos muy separados: publicaciones que alcanzan de 42 a 347 cuentas y publicaciones que se quedan en 3 a 6 (28 nov, 5, 7, 8, 14 y 15 dic). En los dos grupos hay carruseles, imágenes y ganchos distintos, así que con estos datos la caída no se le puede atribuir al gancho.
+- El único aviso explícito de restricción de Instagram es el del post del 7 dic. Los del 14 al 17 dic se publicaron sin aviso.
+
+**Se mide el 27 dic:** posts del 14 dic (P5), 15 dic (por asignar: pasos) y 17 dic (por asignar: pregunta con consecuencia). El 20 dic todavía no cumplían 7 días.
+
+**Ganchos de la semana del 26 dic al 1 ene:** ninguno, porque diciembre llega a 20. Siguen: mar 22 dic **H1** (ya programado) · sáb 2 ene **H2** · mar 5 ene **H1** (segundo uso) · sáb 9 **H3** · mar 12 **H4** · sáb 16 **H5** (o H1b). E1 espera su segundo uso en la segunda ronda (desde el 19 ene). La rotación no cambia, porque un reel medido con la cuenta limitada no justifica moverla.
