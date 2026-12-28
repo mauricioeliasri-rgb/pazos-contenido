@@ -8,9 +8,9 @@ Origen de los ganchos: reporte «Reporte de ganchos: 6 reels virales y 5 ganchos
 
 | ID | Estructura | Gancho base (0–3 s) | Texto en pantalla | Estado |
 | --- | --- | --- | --- | --- |
-| E1 | Historia en escenas (escena reconocible + giro) | «Diciembre. Tu mejor mes.» | Diciembre. Tu mejor mes. | En prueba (uso 1 medido: reel 03, vie 11 dic 19:00, Instagram + TikTok; 30.2% pasa de 3 s) |
-| H1 | Consecuencia de un error común | «Desde que contrataste, la caja ya no cuadra… y no es mala suerte.» | Desde que contrataste, la caja no cuadra | En prueba (uso 1: reel «Desde que contrataste», mar 22 dic 19:00, solo Instagram; programado el 13 dic) |
-| H2 | Autoprueba en el segundo uno | «Contesta sin abrir nada: ¿cuánto vendió cada sucursal ayer?» | ¿Cuánto vendió cada sucursal ayer? | Sin probar |
+| E1 | Historia en escenas (escena reconocible + giro) | «Diciembre. Tu mejor mes.» | Diciembre. Tu mejor mes. | En prueba (uso 1 medido: reel 03, vie 11 dic 19:00, Instagram + TikTok; 30.5% pasa de 3 s) |
+| H1 | Consecuencia de un error común | «Desde que contrataste, la caja ya no cuadra… y no es mala suerte.» | Desde que contrataste, la caja no cuadra | En prueba (uso 1: reel «Desde que contrataste», mar 22 dic 19:00, solo Instagram; preliminar a 5 días: 65.9% pasa de 3 s, 1,474 vistas. Uso 2: mar 5 ene «Desde que tu encargado abre») |
+| H2 | Autoprueba en el segundo uno | «Contesta sin abrir nada: ¿cuánto vendió cada sucursal ayer?» | ¿Cuánto vendió cada sucursal ayer? | En prueba (uso 1: sáb 2 ene «¿Cuánto cobró cada quien ayer?», versión equipo) |
 | H3 | Objeto de diario con verdad incómoda | «Tu banco te avisa cada peso que sale. Tu negocio, no.» (puente: gastos y estado de resultados) | Tu banco te avisa. Tu negocio, no. | Sin probar |
 | H4 | Acertijo con números | «Este mes vendiste doce mil pesos más… y te quedó lo mismo. ¿Dónde está la diferencia?» | Vendes más y te queda lo mismo | Sin probar |
 | H5 | Lista tapada que se destapa | «Roba esta lista antes de abrir tu segunda sucursal.» | Antes de abrir tu segunda sucursal | Sin probar |
@@ -24,6 +24,8 @@ Estructuras de portada ya usadas en posts del feed (línea base):
 - **P5 Empatía:** «Hay días en que todo llega junto…»
 - **P6 Comparativa:** «Libreta, Excel o sistema.»
 - **P7 Errores con consecuencia (número + costo futuro):** «3 errores de diciembre que se pagan en enero.»
+- **P8 Pasos con promesa:** «Tu corte de caja en 4 pasos, para no contar tres veces.»
+- **P9 Pregunta con consecuencia:** «Si faltas una semana, ¿qué pasa?»
 
 Indicaciones de voz y entrega por gancho (detalle en el reporte de ganchos): **H1** firme y sobria, pausa larga antes de «y no es mala suerte», acento en «contrataste» y «no cuadra», tono que cae. **H2** imperativo cercano en «Contesta», «cada sucursal» y «ayer» acentuados, 3 s de silencio en la edición, consecuencia lenta y grave. **H3** contraste: primera mitad neutra, «Tu negocio, no» lento y bajo, «no» seco. **H4** contador que repasa cuentas: «doce mil pesos más» limpio, pausa larga antes de «y te quedó lo mismo», pregunta lenta sin subir al final. **H5** urgente y cómplice, el más rápido, acento en «Roba» y «segunda sucursal», respiro antes de cada renglón. **H6** sereno y seguro, como asesor de inversión: ritmo pausado, acento en «antes del primer día».
 
@@ -73,6 +75,9 @@ Más reciente arriba. Una fila por pieza medida a los 7 días.
 
 | Publicada | Pieza | Formato (red) | Gancho (y hashtags de tema) | Vistas | Alcance | Pasa 3 s | Salta 3 s | Retención | Compartidos | Guardados | Comentarios | Seguidores | Múltiplo | Nota |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | [Si faltas una semana, ¿qué pasa?](https://www.instagram.com/p/DhDWu2JG2Ne/) | Carrusel | P9 · #dueñodenegocio | 189 | 144 | – | – | – | 1 | 0 | 0 | 0 | 9.69 | Medido el 27 dic. Múltiplo inflado: la mediana de los 8 posts previos es 19.5 (casi todos con poco alcance). Contra la línea base de 377: 0.50. Intención por mil: 5.3 |
+| 2026-12-15 | [Tu corte de caja en 4 pasos](https://www.instagram.com/p/Dg-M6Ywm5ND/) | Carrusel | P8 · #puntodeventa | 16 | 5 | – | – | – | 0 | 0 | 0 | 0 | 0.17 | Medido el 27 dic. Mediana previa 96. Contra 377: 0.04. Se quedó en el grupo de 3 a 7 cuentas alcanzadas |
+| 2026-12-14 | [Pagaste a todos. ¿Y a ti?](https://www.instagram.com/p/Dg7n8IiG0hk/) | Imagen | P5 · #emprendermexico | 15 | 7 | – | – | – | 0 | 0 | 0 | 0 | 0.16 | Medido el 27 dic. Mediana previa 96. Contra 377: 0.04. Grupo de poco alcance |
 | 2026-12-12 | [Diccionario del dueño en diciembre](https://www.instagram.com/p/Dg2lotxG_2A/) | Carrusel | P4 · #dueñodenegocio | 178 | 142 | – | – | – | 1 | 0 | 0 | 0 | 1.86 | Medido el 20 dic. Múltiplo inflado: la mediana de los 8 posts previos (95.5) incluye posts con la cuenta limitada. Contra la línea base de 377: 0.47. Intención por mil: 5.6 |
 | 2026-12-11 | [Inventario a ojo (reel 03)](https://www.instagram.com/reel/Dg1E_VPvyih/) | Reel (Instagram) | E1 · #controldeinventario #inventario | 254 | 218 | 30.2% | 69.8% | 5.3 s promedio (% sin dato) | 1 | 0 | 2 | – | – | Medido el 20 dic. Primer reel: sin mediana para comparar. 252 vistas a las 44 h y 254 al medir: dejó de repartirse. Intención por mil: 11.8. 1 repost |
 | 2026-12-11 | [Inventario a ojo (reel 03)](https://www.tiktok.com/@pazos.mx/video/7718216844544347410) | Video (TikTok) | E1 · #controldeinventario #inventario | 89 | sin dato | – | – | sin dato | 0 | sin dato | 0 | – | – | Medido el 20 dic. Primer video. Metricool no entrega tiempo promedio, % completo ni alcance. Mismas 89 vistas que el 13 dic |
@@ -91,24 +96,25 @@ Línea base (posts del 21 nov al 1 dic, antes de la limitación): mediana de 377
 
 ## 6. Clasificación actual
 
-Actualizada el 20 dic 2026. **Cuenta limitada: esta semana no hay veredictos.** Además hay 1 solo reel medido y se necesitan 4 para tener un promedio confiable.
+Actualizada el 27 dic 2026. **Cuenta ya no limitada** (ver salud abajo). Todavía no hay veredictos: hay 1 reel medido a 7 días y 1 preliminar, y se necesitan 4 para tener un promedio confiable.
 
 **Reels de Instagram (orden por % que pasa de 3 s):**
 
 | Lugar | Gancho | Usos medidos | Pasa 3 s | Vistas | Múltiplo | Veredicto |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 (único) | E1 Historia en escenas | 1 | 30.2% | 254 | – | En prueba |
-| – | H1 Consecuencia de un error común | 0 (sale mar 22 dic, se mide el 3 ene) | – | – | – | En prueba |
-| – | H2, H3, H4, H5, H6 | 0 | – | – | – | Sin probar |
+| 1 | H1 Consecuencia de un error común | 1 (preliminar a 5 días; se cierra el 3 ene) | 65.9% | 1,474 | 5.76 contra el único reel previo | En prueba, señal muy fuerte |
+| 2 | E1 Historia en escenas | 1 | 30.5% | 256 | – | En prueba |
+| – | H2 (sale sáb 2 ene), H3, H4, H5, H6 | 0 | – | – | – | Sin probar |
 
-TikTok: E1 con 89 vistas; no alcanza para confirmar ni contradecir.
+H1 preliminar (reel del 22 dic, medido el 27 dic a unos 5 días): 1,474 vistas, 1,303 cuentas alcanzadas, 65.9% pasa de 3 s (34.1% lo salta), 15.3 s de tiempo promedio (de 34.8 s), 1 compartido, 2 guardados, 0 comentarios. Intención por mil: 2.0. Más del doble de % que pasa de 3 s que E1 y casi 6 veces sus vistas. Con 2 reels no hay promedio, así que no es veredicto; sí confirma que H1 se queda en su segundo uso del mar 5 ene.
 
-**Posts del feed (sin veredicto; vistas por uso):** P1 433 · P2 430 · P3 436 y 237 · P5 323 y 12* · P7 169 · P4 20, 22* y 178 · P6 5*. El asterisco marca los publicados del 5 al 8 dic, con la cuenta limitada.
+TikTok: E1 con 90 vistas; no alcanza para confirmar ni contradecir. H1 no salió en TikTok.
 
-**Salud de la cuenta (20 dic): limitada.** Mediana de alcance de las últimas 5 publicaciones = 42 (post 17 dic 42, post 15 dic 4, post 14 dic 6, post 12 dic 142, reel 11 dic 218). Mediana de las 10 anteriores = 156.5 (20 nov al 10 dic). 42 es el 27%, abajo del límite de 30%. Matiz: los posts del 14, 15 y 17 dic todavía no cumplen 7 días, así que pueden subir un poco.
-- Hay dos grupos muy separados: publicaciones que alcanzan de 42 a 347 cuentas y publicaciones que se quedan en 3 a 6 (28 nov, 5, 7, 8, 14 y 15 dic). En los dos grupos hay carruseles, imágenes y ganchos distintos, así que con estos datos la caída no se le puede atribuir al gancho.
-- El único aviso explícito de restricción de Instagram es el del post del 7 dic. Los del 14 al 17 dic se publicaron sin aviso.
+**Posts del feed (sin veredicto; vistas por uso):** P1 434 · P2 432 · P3 437 y 238 · P5 324, 13* y 15 · P9 189 · P7 169 · P4 20, 23* y 178 · P6 8* · P8 16. El asterisco marca los publicados del 5 al 8 dic, con la cuenta limitada.
 
-**Se mide el 27 dic:** posts del 14 dic (P5), 15 dic (por asignar: pasos) y 17 dic (por asignar: pregunta con consecuencia). El 20 dic todavía no cumplían 7 días.
+**Salud de la cuenta (27 dic): no limitada.** Mediana de alcance de las últimas 5 publicaciones = 142 (reel 22 dic 1,303, post 17 dic 144, post 15 dic 5, post 14 dic 7, post 12 dic 142). Mediana de las 10 anteriores = 156.5 (23 nov al 11 dic). 142 es el 91%, arriba del límite de 30%.
+- Sigue habiendo dos grupos: publicaciones que alcanzan 120 a 1,303 cuentas y publicaciones que se quedan en 4 a 7 (28 nov, 5, 7, 8, 14 y 15 dic). Las del grupo bajo son carruseles e imágenes con ganchos distintos (P4, P5, P6, P8), así que no se le puede atribuir al gancho. Tampoco sigue un día fijo: hay lunes, martes y sábados en los dos grupos.
 
-**Ganchos de la semana del 26 dic al 1 ene:** ninguno, porque diciembre llega a 20. Siguen: mar 22 dic **H1** (ya programado) · sáb 2 ene **H2** · mar 5 ene **H1** (segundo uso) · sáb 9 **H3** · mar 12 **H4** · sáb 16 **H5** (o H1b). E1 espera su segundo uso en la segunda ronda (desde el 19 ene). La rotación no cambia, porque un reel medido con la cuenta limitada no justifica moverla.
+**Se mide el 3 ene:** reel del 22 dic (H1) a 7 días. **El 10 ene:** reel del sáb 2 ene (H2), post del lun 4 ene (P1).
+
+**Ganchos de la semana del 2 al 8 ene:** sáb 2 **H2** (primer uso, versión equipo: «Contesta sin abrir nada: ¿cuánto cobró cada quien ayer?») · mar 5 **H1** (segundo uso, la mejor señal hasta hoy: «Desde que tu encargado abre, ya no sabes qué pasa… y no es falta de confianza») · posts lun 4 **P1** (escena con número, de lo mejor en la línea base) y jue 7 **P6** (comparativa, a probar con la cuenta sana). Siguen: sáb 9 **H3** · mar 12 **H4** · sáb 16 **H5** (o H1b). Si H1 cierra a 7 días arriba de 50% y H2 queda abajo, se propone una variante H1b para la segunda ronda.

@@ -66,3 +66,18 @@ Prueba de ganchos en enero (ver ganchos.md): H1 ya se usa el mar 22 dic, así qu
 - El reel del mar 22 (H1) sigue programado, con video y portada respondiendo en el repo. No se movió.
 - Las carpetas de la computadora (la de videos y audios, y Downloads) no estaban conectadas en esta sesión. No hizo falta voz esta semana. La corrida del 27 dic sí la necesita: reels del sáb 2 (H2) y mar 5 ene (H1, + TikTok).
 - Siguiente corrida (dom 27 dic): semana del 2 al 8 ene, eje «equipo y permisos». SÁB 2 reel H2 · LUN 4 post · MAR 5 reel H1 + TikTok · MIÉ 6 story · JUE 7 post. Son 6 de las 20 de enero.
+
+## Semana 7 · 2 – 8 ene 2027 (Fase 2 · Autoridad; eje «equipo y permisos»)
+Guion: herramientas/semana7/guion_semana7.md. Piezas en semana7-2027-01/. 6 de las 20 de enero.
+SÁB 2   9:00  REEL (solo Instagram)   ENTRETENIMIENTO  TOFU  H2 · Contesta sin abrir nada: ¿cuánto cobró cada quien ayer?   CTA ERP   [BORRADOR en Metricool: falta la voz]
+LUN 4   8:00  IMAGEN                  EMPATÍA          TOFU  P1 · Primer lunes del año: otra vez todo tú                    CTA guardar
+MAR 5  19:00  REEL + TikTok           MIEDO            MOFU  H1 · Desde que tu encargado abre, ya no sabes qué pasa…       CTA NEGOCIO  [BORRADOR en Metricool: falta la voz]
+MIÉ 6  13:00  STORY                   EDUCACIÓN        BOFU  Empieza enero con tu equipo en orden (sticker de link a la demo)  Manual
+JUE 7   8:00  CARRUSEL 6              EDUCACIÓN        MOFU  P6 · Cajero, encargado o dueño: ¿qué ve cada quien?            CTA ADMINISTRACIÓN
+
+## Corrida del 27 dic (semana 7)
+- Medido a 7 días: posts del 14 dic (P5, 15 vistas), 15 dic (P8, 16) y 17 dic (P9, 189). Reel del 22 dic (H1) preliminar a 5 días: 1,474 vistas, 65.9% pasa de 3 s; se cierra el 3 ene. Ver ganchos.md.
+- Cuenta ya no limitada (91% contra el límite de 30%).
+- La computadora de Mauricio no estaba conectada al puente (sin navegador integrado ni carpetas), así que no se generó la voz de ElevenLabs. Los dos reels se renderizaron con los tiempos estimados del guion y pista silenciosa, y quedaron en Metricool como borrador (draft true, no se publican ni cuentan). Pendiente: generar las dos voces (texto en el guion), resincronizar con `python3 render.py silencios voz.mp3` en herramientas/reels/mar05_encargado/ (y cambiar la lista B en sab02_cadaquien/render.py), reemplazar el video y quitar el borrador antes del sáb 2 a las 9:00 y del mar 5 a las 19:00.
+- Diseño: post del lun 4 (agenda), story del mié 6 y carrusel del jue 7 (matriz de permisos, con la captura real de la pantalla Personal en la slide 6).
+- Siguiente corrida (dom 3 ene): semana del 9 al 15 ene, eje «varias sucursales». SÁB 9 reel H3 · LUN 11 post · MAR 12 reel H4 + TikTok. Medir H1 (22 dic) a 7 días.
